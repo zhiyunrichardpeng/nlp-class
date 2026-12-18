@@ -1,0 +1,28 @@
+{% assign current_hw = site.programming_homeworks | where: "id", page.hw_id | first %}
+
+{% if current_hw %}
+  {% unless current_hw.enabled %}
+<div class="alert alert-warning" role="alert">
+  <strong>Archived Homework:</strong> This programming assignment (<code>{{ current_hw.id }}</code> — {{ current_hw.title }}) is stored in the reusable homework bank and is <strong>not assigned in {{ site.semester }}</strong>. See the <a href="{{ site.baseurl }}/index.html">Course Information</a> page or the <strong>Homework</strong> menu for active {{ site.semester }} assignments.
+</div>
+  {% endunless %}
+
+<h1>{{ current_hw.label }}: {{ current_hw.title }}</h1>
+
+<p>
+  <span class="text-info"><strong>Start:</strong> {{ current_hw.startdate }}</span> |
+  <span class="text-warning"><strong>Due:</strong> {{ current_hw.deadline }}</span> |
+  <span><strong>Weight:</strong> {{ current_hw.weight }}</span>
+</p>
+
+<div class="alert alert-info" role="alert">
+  <strong>Submission &amp; Grading ({{ site.semester }}):</strong>
+  Submit on <a href="{{ site.hwsubmit.url }}">{{ site.hwsubmit.name }}</a> in your course team ({{ site.group.minsize }}–{{ site.group.maxsize }} students; same team as the final project).
+  {% if current_hw.autograded and current_hw.report_required == false %}
+  This assignment is <strong>auto-graded only</strong> — <strong>no written report or notebook write-up is required</strong>.
+  {% elsif current_hw.autograded %}
+  This assignment includes both auto-graded evaluation and a written notebook report.
+  {% endif %}
+  Conceptual questions for this course are assessed separately via online quizzes on <a href="{{ site.canvas }}">{{ site.platform }}</a> (unlimited attempts allowed before each deadline).
+</div>
+{% endif %}

@@ -3,18 +3,17 @@ layout: default
 img: artsrouni
 img_link: http://www.hutchinsweb.me.uk/IJT-2004.pdf
 caption: "Georges Artsrouni's mechanical brain, a translation device patented in 1933 in France."
-title: Syllabus
+title: Schedule
 active_tab: syllabus
 ---
 
-## Schedule
+## Schedule ({{ site.semester }} — {{ site.course_code }})
 
-The schedule is preliminary and subject to change.   Slides will be updated as the term progresses.
+The schedule is adapted from the Fall 2026 offering and aligned with the SFU Spring 2027 academic calendar (**Jan 5 – Apr 12, 2027**; Reading Break **Feb 15–21, 2027**; Exam Period **Apr 14–26, 2027**). Exact lecture dates and slides will be updated on [{{ site.platform }}]({{ site.canvas }}) as the term progresses.
 
-### [Course Recordings (CMPT 713 X1)](https://coursys.sfu.ca/#hi-there)
-- [SFU Stream Channel](https://stream.sfu.ca/Media/Channel/1267-cmpt-413-d100/browse/null/most-recent/null/0/null)
-- [YouTube link](https://www.youtube.com/playlist?list=PLSyETVkR56eI)
-- [BiliBili link](https://space.bilibili.com/3494365515221936/lists/7053025?type=season)
+### Course Recordings ({{ site.course_code }} — {{ site.semester }})
+* **Canvas / SFU Stream**: TBD (Spring 2027)
+* **YouTube / BiliBili**: TBD (Spring 2027; reference recordings from Fall 2026 are available via the instructor's channels)
 
 <style type="text/css">
     .bs-example{
@@ -27,12 +26,12 @@ The schedule is preliminary and subject to change.   Slides will be updated as t
         <table>
         <thead><tr>
           <th>Week</th>
-          <th>Date</th>
+          <th>Dates</th>
           <th>Topic</th>
-          <th>Assignments</th>
+          <th>Assignments &amp; Project</th>
           <th>Readings and Resources</th>
         </tr></thead>
-        <tbody>  
+        <tbody>
         {% for week in site.data.schedule %}
           <tr>
           {% assign nrows = week.dates.size | plus: 1 %}
@@ -40,42 +39,42 @@ The schedule is preliminary and subject to change.   Slides will be updated as t
           </tr>
           {% for date in week.dates %}
             <tr {% if date.noclass %}class="noclass"{% endif %}>
-              <td>{{ date.date }} {{ tutorials_by_id["1"].title }} </td>
+              <td>{{ date.date }}</td>
               <td>
                 {% if date.noclass %}
-                  No class - {{ date.title }}
-                {% elsif date.title or date.tutorial %}
+                  No class — {{ date.title }}
+                {% elsif date.title or date.tutorial != null %}
                   {% if date.title %}
-                    {% if date.recorded %} 
-                      Recorded 
-                    {% endif %}  
-                    {% if date.speaker %} 
+                    {% if date.recorded %}
+                      Recorded
+                    {% endif %}
+                    {% if date.speaker %}
                       Guest Lecture by <a href="{{date.speaker.url}}">{{date.speaker.name}}</a>: {{ date.title }} <br/>
-                    {% else %}  
+                    {% else %}
                       Lecture: {{ date.title }} <br/>
-                    {% endif %}  
+                    {% endif %}
                     {% if date.leclinks %}
                       {% for link in date.leclinks %}
                         [<a href="{{link.url}}">{{link.name}}</a>]
                       {% endfor %}
                       <br/>
-                    {% endif %} 
+                    {% endif %}
                     {% if date.talks %}
                       {% for talk in date.talks %}
                         {% if talk.url %}
-                          <a href="{{talk.url}}">{{talk.name}}</a> 
-                        {% else %}  
+                          <a href="{{talk.url}}">{{talk.name}}</a>
+                        {% else %}
                           {{talk.name}}
-                        {% endif %} 
+                        {% endif %}
                         {% if talk.speakerUrl %}
                           (<a href="{{talk.speakerUrl}}">{{talk.speaker}}</a>)
-                        {% else %}  
+                        {% else %}
                           ({{talk.speaker}})
-                        {% endif %} 
+                        {% endif %}
                         <br/>
                       {% endfor %}
-                    {% endif %} 
-                  {% endif %} 
+                    {% endif %}
+                  {% endif %}
                   {% if date.tutorial != null %}
                     Tutorial (optional): {{ site.tutorials[date.tutorial].title }}<br/>
                     {% if date.tutlinks %}
@@ -83,56 +82,68 @@ The schedule is preliminary and subject to change.   Slides will be updated as t
                         [<a href="{{link.url}}">{{link.name}}</a>]
                       {% endfor %}
                       <br/>
-                    {% endif %} 
+                    {% endif %}
                   {% endif %}
                 {% endif %}
               </td>
               <td>
-                {% if date.hwdue %}
-                  Due: <a href="{{site.baseurl}}/hw{{date.hwdue}}.html">HW{{ date.hwdue }}</a><br/>
+                {% if date.hwout_id %}
+                  {% assign hw_out = site.programming_homeworks | where: "id", date.hwout_id | first %}
+                  {% if hw_out and hw_out.enabled %}
+                    Out: <a href="{{site.baseurl}}/{{ hw_out.page }}">{{ hw_out.label }} ({{ hw_out.title }})</a><br/>
+                  {% endif %}
+                {% endif %}
+                {% if date.hwdue_id %}
+                  {% assign hw_due = site.programming_homeworks | where: "id", date.hwdue_id | first %}
+                  {% if hw_due and hw_due.enabled %}
+                    Due: <a href="{{site.baseurl}}/{{ hw_due.page }}">{{ hw_due.label }} ({{ hw_due.title }})</a><br/>
+                  {% endif %}
+                {% endif %}
+                {% if date.quiz %}
+                  {{ date.quiz }}<br/>
                 {% endif %}
                 {% if date.project %}
-                  Due: {{ date.project }}<br/>
+                  {{ date.project }}<br/>
                 {% endif %}
               </td>
-              {% if date.skipread %} 
+              {% if date.skipread %}
               {% else %}
-                 {% if date.keepread %}
-                   {% assign keepread = date.keepread %}
-                {% else %} 
-                   {% assign keepread = 1 %} 
+                {% if date.keepread %}
+                  {% assign keepread = date.keepread %}
+                {% else %}
+                  {% assign keepread = 1 %}
                 {% endif %}
               <td rowspan="{{ keepread }}">
                 {% if date.lecture %}
-                  {% assign lectures = site.data.syllabus | where_exp: "item", "date.lecture contains item.tag" %}
+                  {% assign lectures = site.data.syllabus | where: "tag", date.lecture %}
                   {% for lecture in lectures %}
                       <ul>
                       {% if date.readings %}
-                         {% assign readings = lectures[0].readings | where: "tag", date.readings[0] %}
+                         {% assign readings = lecture.readings | where: "tag", date.readings[0] %}
                       {% else %}
-                         {% assign readings = lectures[0].readings %}
-                      {% endif %}  
+                         {% assign readings = lecture.readings %}
+                      {% endif %}
                       {% for link in readings %}
-                        <li> 
-                        {%if link.optional %}
+                        <li>
+                        {% if link.optional %}
                           (optional)
                         {% endif %}
-                        {%if link.abbr %}
+                        {% if link.abbr %}
                           <a href="{{ link.url }}">{{ link.title }}</a>
                         {% else %}
                           <a href="{{ link.url }}">{{ link.title }}</a>.
-                          {%if link.author %}
+                          {% if link.author %}
                               {{ link.author }}.
                           {% endif %}
                         {% endif %}
-                        {%if link.citation %}
+                        {% if link.citation %}
                             {{ link.citation }}.
                         {% endif %}
-                        {%if link.video %}
+                        {% if link.video %}
                             <a href="{{ link.video }}"><span class="glyphicon glyphicon-film"></span></a>
                         {% endif %}
-                        {% if link.download %} 
-                            <a href="{{ link.download }}"><span class="glyphicon glyphicon-save"> </span></a> 
+                        {% if link.download %}
+                            <a href="{{ link.download }}"><span class="glyphicon glyphicon-save"> </span></a>
                         {% endif %}
                         </li>
                       {% endfor %}
@@ -148,4 +159,3 @@ The schedule is preliminary and subject to change.   Slides will be updated as t
         </table>
     </div>
 </div>
-

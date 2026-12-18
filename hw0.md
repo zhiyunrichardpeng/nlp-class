@@ -5,23 +5,12 @@ img_link: http://en.wikipedia.org/wiki/Blade_Runner
 caption: "In Blade Runner, a conversation distinguishes replicants from humans."
 title: Homework | Setup
 active_tab: homework
+hw_id: hw0
 ---
 
-# Homework 0
+{% include hw_header.html %}
 
-<span class="text-info">Start on {{ site.hwdates[0].startdate }}</span> |
-<span class="text-warning">Due on {{ site.hwdates[0].deadline }}</span>
-
-## Conceptual question
-
-<span class="text-info">Out on {{ site.hwdates[0].startdate }}.</span> 
-{% if site.hwdates[0].hwc-url %}
-<span>Posted on [{{site.hwc01}}]({{ site.hwdates[0].hwc-url }}).</span> 
-{% endif %}
-
-Please submit your conceptual question to Gradescope and your programming question to Coursys.
-
-# Programming Homework 0: Setup
+## Programming Setup Instructions
 
 Before getting started, note that homeworks are developed and best run on linux with a terminal.  You should also be able to use MacOS and a terminal, but Windows is not recommended.  If you only have a Windows machine and want to use that, you should install the Windows Linux Subsystem or a Linux Virtual Machine so that you can have a terminal for running your homework. 
 

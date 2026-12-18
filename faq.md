@@ -11,35 +11,33 @@ active_tab: faq
 
 ### Reference books
 
-* There is no official textbook for the course, but if you would like to read further about NLP, here are some good reference books:
-    * [Speech and Language Processing](https://web.stanford.edu/~jurafsky/slp3/) by [Dan Jurafsky](http://www.stanford.edu/~jurafsky) and [James Martin](http://www.cs.colorado.edu/~martin).
-    * [Foundations of Large Language Models](https://arxiv.org/pdf/2501.09223) by [Tong Xiao](https://www.nlplab.com/members/xiaotong) and [Jingbo Zhu](https://www.nlplab.com/members/zhujingbo.html)
+* There is no official textbook for the course, but if you would like to read further about NLP and LLMs, here are recommended free/reference books:
+    * [Speech and Language Processing (3rd ed.)](https://web.stanford.edu/~jurafsky/slp3/) by [Dan Jurafsky](http://www.stanford.edu/~jurafsky) and [James Martin](http://www.cs.colorado.edu/~martin).
+    * [Foundations of Large Language Models](https://arxiv.org/pdf/2501.09223) by [Tong Xiao](https://www.nlplab.com/members/xiaotong) and [Jingbo Zhu](https://www.nlplab.com/members/zhujingbo.html).
+    * [Natural Language Processing](https://github.com/jacobeisenstein/gt-nlp-class/blob/master/notes/eisenstein-nlp-notes.pdf) by [Jacob Eisenstein](https://jacobeisenstein.github.io/).
+    * [Neural Network Methods for Natural Language Processing](http://u.cs.biu.ac.il/~yogo/nnlp.pdf) by Yoav Goldberg.
 
+### Email &amp; Communication Policy
 
-### Email policy
-
-* We will be using [{{site.forumname}}]({{ site.forum }}) for **all** discussions including asking for help. For syllabus, practice, homeworks, exams, or other clarification emails **do not** email me (the instructor) or the TA(s) directly.  Please ask your questions on [{{site.forumname}}]({{ site.forum }}) so that all students benefit from clarification responses.
-* You can message the instructor and TA directly on the discussion board so you are much more likely to get a response on the discussion forum than sending email.
-* If you email the instructor directly for personal matters that are inappropriate for the {{site.forumname}}, use your SFU email address to send the email (do not use any other provider), and use either <code>cmpt413:</code> or <code>cmpt713:</code> as the prefix in your subject line.
+* We use **[{{ site.platform }}]({{ site.canvas }})** exclusively for all course announcements, discussions, submissions, and grades (Coursys and Gradescope are not used).
+* For syllabus, quizzes, programming assignments, project, or exam clarification questions, **do not** email the instructor or TAs directly. Post on the [{{ site.forumname }}]({{ site.forum }}) so all students benefit from clarification responses.
+* If you must email the instructor directly for personal matters inappropriate for the forum, use your SFU email address only and include `cmpt713:` as the subject prefix.
 * Do not email the TAs directly (without cc:ing the instructor) under any circumstance.
-* Before you email or post to the {{site.forumname}} **read this FAQ**.
+* Before posting or emailing, **read this FAQ**.
 
 ### How to ask a question
 
-How to ask a question on [{{site.forumname}}]({{ site.forum }}):
+How to ask a question on the [{{ site.forumname }}]({{ site.forum }}):
 
-* Do not ask two or more questions about different issues in the same topic. Ask each question as a separate topic.
-* First check your code on a CSIL Linux machine. If the problem goes away then the issue is with your development environment.
-* Describe your computing environment, e.g. Running Ubuntu Linux 16.04 and gcc version 5.4 on a VirtualBox VM. Depending on the complexity of your problem, more details might be required. If you are using a CSIL Linux machine just the hostname is sufficient.
-* If you are using a Windows machine then installing Ubuntu on a virtual machine as using that as your dev environment is a good idea. We cannot offer help debugging your home computing environment.
-* Do tell us what steps you take to invoke the problem, as well as what you've tried so far to fix it.
-* Do not open a new issue if there already exists an older one that asks the same question. First read through any issues that seem related to your own question before you post on the discussion board. This will save everybody time.
-* One skill to develop is how to ask a question that has a higher chance of being answered. In any situation, no matter how frustrated you might feel, it does not hurt to ask your question politely.  Read what you have written before you hit "Post" or "Reply". Add one polite word to one sentence if there are none. This will always help you in the long run.
+* Do not ask two or more unrelated questions in the same thread. Ask each question as a separate topic.
+* First check your code on a CSIL Linux machine. If the problem goes away, the issue is with your local environment.
+* Describe your computing environment, what steps reproduce the issue, and what you have already tried.
+* Check existing threads before opening a new one.
 
 ### Grading
 
-* The grade for the course is computed using the final marks which are a weighted average of each activity as defined on the [main page](index.html).
-* The tentative grade cutoff are as follows (note that the cutoffs are subject to change):
+* The course grade is computed using the weighted breakdown listed on the [Course Information]({{ site.baseurl }}/index.html) page.
+* Tentative grade cutoffs (subject to change):
 
   | **Final Grade** | **Final marks** |
   | A+ | >98 |
@@ -55,152 +53,57 @@ How to ask a question on [{{site.forumname}}]({{ site.forum }}):
   | F  | &le;50 |
   {: .table}
 
-### Homework Submission and Grace Days
+### Quizzes, Programming Assignments &amp; Grace Days
 
-* You have to submit several deliverables for each homework as specified on the homework pages.
-* Your homework solution will be submitted electronically on [Coursys]({{ site.coursys }}) and Gradescope.
-* Please include an `answer/README.md` file for any documentation outside of the source code especially for code obtained from elsewhere.
-* All homeworks are due by 11:59PM on the homework due date.
-* Each **programming** homework comes with 2 grace days. However the grace days only apply to those who have a valid submission on the due date. The default is usually a valid submission. For example, if your programming homework deadline is Wednesday 11:59PM and you submit a valid solution then you have until Friday night 11:59PM to modify your programming homework submission.
-* We will make every attempt to release grades for each homework as soon as possible. However, this means that after we review the source code we might have to lower your official grade. If you cheated in some way, such as copying your submission or you have violated the ground rules for each homework, your grades will be decreased from the initial value.
-* To request an extension of the due date due to a medical problem, you must submit the [official SFU Certificate of Illness](https://www.sfu.ca/content/dam/sfu/students/academicsuccess/academicconcessions/2022-SFU_AcademicConcession_SelfDeclarationForm.pdf). Depending on the circumstances you may still lose part of your marks if your medical problem was only for a small portion of the entire homework duration.
+* **Canvas Only**: All conceptual quizzes, programming assignments, and project deliverables are submitted and graded on [{{ site.platform }}]({{ site.canvas }}).
+* **Online Conceptual Quizzes (10%)**: Quizzes 1–4 replace written conceptual homeworks and allow **unlimited attempts** before each quiz deadline.
+* **Programming Assignments (8% — PA1 &amp; PA2, 4% each)**: Both programming assignments are **auto-graded only**; **no written report or notebook write-up is required**.
+* All deadlines are 11:59 PM Pacific Time unless otherwise announced on Canvas.
+* Each **programming assignment** comes with 2 grace days (provided you have a valid submission by the deadline). There are **no grace days** for online quizzes or final project deliverables.
+* To request an extension due to a medical issue, submit the [official SFU Academic Concession Self-Declaration Form](https://www.sfu.ca/content/dam/sfu/students/academicsuccess/academicconcessions/2022-SFU_AcademicConcession_SelfDeclarationForm.pdf).
 
-### Groups
-    
-* The **programming** homeworks will be solved in groups. Groups are {{ site.group.minsize }} to {{ site.group.maxsize }} people. All groups must be formed before the Homework 0 due date.
-* You are allowed to leave a group and form a group of size one at the start of each homework but not at the end.
-* Each group will create a single submission and upload it to [Coursys]({{ site.coursys }}) on or before the due date.
-* Each group member will be graded on their self report and any commit logs that are submitted. If the TA or the instructor perceives there is a problem with collaboration in a group, certain group members can get zero marks. If you are pair programming, take turns in switching the user doing the commits to the repository.
-* __Effective group collaboration__: We are looking to see effective collaboration to solve the homework assignment. People can play different roles and sometimes more than one role in the same homework:
-    * Designer: creates a plan for implementation and coordinates activities of the group. Should create design docs (text files or markdown or equivalent only). Put these documents in the directory `docs` and mention the files in your `README.username` file (where `username` is your SFU login username).
-    * Code reviews: write a critical view of the implementation by the group. Points out what is missing, inelegant code, etc. and produces a code review document (text files or markdown or equivalent only). Put these documents in the directory `docs` and mention the files in your `README.username` file.
-    * Development: write the code. This can be done in collaboration.
-    * Testcases: write testcases to stress test the code. Provide the testcases in your submission.
-* **Warning**: if you are missing a `README.username` file in your group source submission then that `username` might get zero marks.  Note that is it not sufficient to have a `README.username` without actually contributing to the assignment.  If you do not contribute to the assignment (as indicated in the report and the git commit logs), you will also receive zero marks for the assignment.
-* Use `git` for version control and effective collaboration. See the section below on setting up `git` for this course.
-* Keep an eye out for comments from the instructor or TAs on your Github code repository for each homework.
+### Teams &amp; Collaboration Policy
+
+* **Team size**: Teams consist of **{{ site.group.minsize }} to {{ site.group.maxsize }} students**. Teams are formed starting in **Week 2** (Project Launch) and finalized by Week 4.
+* **Shared teams**: You work in the **same team** for both the programming assignments (PA1–PA2) and the final project.
+* **Scaled project expectations**: Larger teams are welcome to tackle more ambitious research projects, with **proportionally higher expectations for project scope and deliverables**.
+* **Individual contributions &amp; free-rider penalty**: Every project submission must include a clear individual contributions description (and git history / documentation as appropriate). **TAs review the contributions description during grading, and free-riders will incur grade penalties** (up to zero marks on group components if a member did not contribute).
+* Use `git` for version control and effective collaboration.
 
 ### Academic Honesty
 
-* Some examples of unacceptable behaviour in homeworks:
-    * Handing in assignments that are not 100% your own work (in design, implementation, wording, etc.), without proper citation. There must be a README file in your submission with citations to any external code used.
-    * Sharing code fragments with others in class is not allowed.
-    * Keep discussions to high level information rather than specific code hints.
-    * Copying and then obfuscating code is a serious academic honesty violation.
-    * Submitting work that has been submitted before, for any course at any institution.
-* Some examples of unacceptable behaviour in exams:
-    * Using any unpermitted resources during an exam.
-    * Looking at, or attempting to look at, another student's paper during an exam.
-* If you are unclear on what academic honesty is, see Simon Fraser University's [Policy S10-01](https://www.sfu.ca/policies/gazette/student/s10-01.html).
-* All instances of academic dishonesty will be dealt with very severely.
-* In general, minimum requested penalties will be as follows:
-    * For assignments: a mark of -100% on the assignment. So, academic dishonesty on an assignment worth 5% of your final mark will result in a zero on the assignment, and a penalty of 5% from your final grade.
-    * For exams: an F in the course.
-    * Please note that these are minimum penalties. At the instructor's option, more severe penalties may be given/requested.  All instances of academic dishonesty will be noted on your University record.
-* The instructor may use an automated service that will check for plagiarism.
+* Unacceptable behaviour in assignments and projects includes:
+    * Handing in work that is not 100% your team's own work without proper citation/attribution.
+    * Sharing code fragments across different teams.
+    * Copying and obfuscating code.
+    * Submitting work previously submitted for another course at any institution.
+* Unacceptable behaviour in exams includes:
+    * Using any unpermitted resources or unauthorized software/network access during an in-person CSIL computer exam.
+    * Looking at another student's screen or paper during an exam.
+* See Simon Fraser University's [Policy S10-01](https://www.sfu.ca/policies/gazette/student/s10-01.html).
+* Minimum requested penalties: `-100%` on the assignment/component for coursework dishonesty, and an `F` in the course for exam dishonesty, reported on your University record.
 
 ### CSIL
-    
-* For remote access, you will need to setup [SFU VPN](https://www.sfu.ca/information-systems/services/sfu-vpn.html).
-* Use SSH via SFU VPN for [remote access to CSIL](https://www.sfu.ca/fas/computing/support/csil/remote-access.html). 
-* CSIL computers accept SSH connections on port 24 (rather than the usual port 22) so use `ssh -p 24 csil-cpu1.csil.sfu.ca` to connect.
-* If your local machine (e.g your laptop) has a different username from your SFU username (your username can be found by examining your SFU email address: `[username]@sfu.ca`), then prefix the SFU username to the ssh or scp command. `ssh [username]@[hostname].csil.sfu.ca`.
-* You may want to refer to a quick Unix tutorial. There are several on the web. The following one covers most of what you need to use the Linux shell effectively: [Quick Unix Tutorial](http://www.ee.surrey.ac.uk/Teaching/Unix/index.html).
-*  On some CSIL Linux machines, in some rare cases, you might have to extend your CPU time limit for a process. If you are using tcsh then run the command "limit cputime 1800" to extend CPU time to 1800 secs or 30 mins. If you are using bash then use the command "ulimit -t 1800".
-* Professional Masters students have access to the lab machines in [SECB 1010 and SECB 1013](https://www.sfu.ca/fas/computing/support/csil/hardware-mpcs.html). Those machines have RTX 4000 GPUs. See [CSIL Hardware](https://www.sfu.ca/fas/computing/support/csil/hardware.html) for other types of machines that is available in CSIL.
 
-#### Using the computer from the command line shell
-
-In the instructions that follow, you will operate the computer using
-the text-based command-line interface, known as the "shell". Start
-off by reading [the CSIL guide to Linux](https://www.sfu.ca/fas/computing/support/csil/unix.html){:target="_blank"}
-
-Are you confident you know how to use the shell? Do [the shell challenge](shell_fu.txt)
-to prove to yourself that you really know how to use the command shell.
-
-Stop! We know that students skip over links! If you are
-new to Linux, you really need to read up on some basics.
-Read [the CSIL guide to Linux](https://www.sfu.ca/fas/computing/support/csil/unix.html){:target="_blank"} now!
-
-#### Logging in to CSIL
-
-It's time to get yourself set up in the CSIL Lab.
-
-CSIL is open starting the second week of the semester, 24 hours a day, 7 days a week. All your CMPT 127 lab sessions are in CSIL. Log in to the **Linux** machines.  Use
-the same username and password as before.
-
-The machines in these rooms have Linux and Windows installed. If you a machine running Windows, simply restart the machine and select Linux when prompted.
-
-Once logged into Linux, you should see a familiar desktop interface.  In order to manipulate most of your work, you will need a terminal window which runs the "shell".
-
-Click the launcher in the upper-left corner of the desktop interface and start the "Terminal Emulator" application, or Terminal for short.  It should be under the Accessories submenu.  If you can't find it, then try searching for `Terminal` in the search box.
-
-The Terminal will allow you to type commands to manipulate, run and test programs in your labs.  But there will be no programming in this lab.  In this lab you are going to use Git.
-
-Just a heads up about the directory `$HOME/sfuhome` on CSIL machines.  You should clone your repo inside your `$HOME` directory. You should not work inside your `$HOME/sfuhome` directory.
+* For remote access to CSIL, set up [SFU VPN](https://www.sfu.ca/information-systems/services/sfu-vpn.html) and follow the [CSIL remote access guide](https://www.sfu.ca/fas/computing/support/csil/remote-access.html).
+* CSIL SSH runs on port 24: `ssh -p 24 [username]@csil-cpu1.csil.sfu.ca`.
+* Clone your repositories inside `$HOME` (not inside `$HOME/sfuhome`).
+* Review the [CSIL guide to Linux](https://www.sfu.ca/fas/computing/support/csil/unix.html) and [CSIL hardware](https://www.sfu.ca/fas/computing/support/csil/hardware.html) if you are new to CSIL Linux machines.
 
 ### Exams
 
-* If you must miss an exam because of a medical problem, you should make an attempt to contact me prior to the exam either by email or a message in my mailbox and you must submit the [official SFU Certificate of Illness](http://www.sfu.ca/content/dam/sfu/students/pdf/certificate-of-illness.pdf).
-* If you miss an exam due to valid medical reasons you will be graded on your performance on the rest of the course.
-* **Make up exams will not be given under any circumstances**.
+* Both the **Midterm Exam (15%, Week 7)** and **Final Exam (25%, Exam Period)** are held **in-person on CSIL computers**.
+* **Fall 2026 rules apply**: Sample exams will be provided; a **calculator** and **one page (double-sided) cheat sheet** are allowed.
+* **Exam scope**:
+    * **Midterm**: Weeks 1–6 classic NLP/ML concepts and gradient calculations.
+    * **Final**: ~80–85% Transformers, pretraining, and posttraining (conceptual, quantitative, and diagnostic analysis) + ~15–20% advanced topics, with light continuity from Weeks 1–6 foundations.
+* If you must miss an exam due to a valid medical emergency, contact the instructor prior to the exam and submit official documentation. **Make-up exams will not be given under any circumstances.**
 
 ### Mark Appeals
 
-Except for final grades, this is how you can go about getting your mark changed:
+* Requests for re-evaluation must be submitted to the course instructor within two weeks after marks are released (or before the final exam, whichever comes first). TAs only correct arithmetic or data-entry errors.
+* Re-evaluation covers the entire deliverable and the resulting mark may increase or decrease.
 
-* Requests for a change in your mark must come to the course instructor.  Teaching Assistants will not change your mark, except for errors in addition or data entry.
-* Requests should come in the same form as you received your marks: if you got marks by email, forward that email to the instructor; if you had paper handed back, return that.
-* You should give a brief explanation of why you want your mark reevaluated.
-* The instructor will remark the entire assignment/test.  This will be your mark, whether it is higher or lower than the original.
-* Appeals may be made up to two weeks after the mark is returned or until the final exam date, whichever is <em>first</em>.  After that deadline, you must make a formal mark appeal for any changes.
-* For exams in particular, these are not reasons to get more marks:
-    * I knew what I was saying here, but didn't write it.
-    * This is the correct answer for some question other than the one asked, but I didn't get any marks for it.
-    * I didn't understand the question.
+### Disclaimers
 
-### Final Marks Appeals
-
-If you're concerned about your mark at the end of the course, you can talk to the instructor.  Here are some guidelines:
-
-* You can come to the instructor's office at designated times to review your final exam.
-* Like assignments, you can ask the instructor to reevaluate your final exam marking.
-* The following are not good reasons to get a higher final mark:
-    * I want it.
-    * I think I deserve it.
-    * I need it.
-    * I'm close to the next grade cutoff.
-* This is a good reason:
-    * There's a marking irregularity on my final or some other piece of work.
-* The marking scheme is fixed.  If you did badly on a midterm, you can't weight the final more heavily.
-
-### Disclaimers about this web page
-
-* All course information on this web page is tentative and could be in error. It can also change at any time. Confirm crucial dates or information with me in person during class. Double check with SFU calendar or schedule information for official class times and final exams time and location.
-* Students are expected to attend all classes: announcements about assigned readings, homeworks and exams will be made available at the start of each class. Such announcements may not be made on this web page, so don't rely on information here instead of attending class.
-
-
-### Easter eggs
-
-#### Easy
-
-qrrc yrneavat sbe ayc unf orra fhpprffshy ng vzcebivat erfhygf ba
-znal ayc gnfxf ol erylvat ba fpnyvat hc zbqryf, naq nf n pbafrdhrapr
-gur zbqryf gung fpnyr orggre ner gur barf gung ner fghqvrq naq hfrq
-obgu va erfrnepu naq va vaqhfgel. guvf pbhefr jvyy or sbphfrq ba
-pheerag nqinaprq zrgubqf gung ner pbafvqrerq fgngr-bs-gur-neg va
-ayc.
-
-#### Harder
-
-gvtiv tjknlybhfu ewk jdsxg dd lay poymsgquqjx uxnqy lxzua baqq
-rjf sk kqopupiaj-lh-onxgm sgfywxlvc ybrtbj bh bxtnr qi uuzqcsaaoa
-vfviyeke, nwoxn-omjnqq hucx-uopblsipp esj djbubih kwvbiensds vr
-frswf feoxdzfz qaow dfgs kkll-paekphu eutaoq. ujlw ivcacq kxbc yixqp
-nn vki bhzrygf pigwvnn ld tsclrntn ukdts cfvxfn ll nbvxvfr tjxshovu,
-ycia-rtnjpj ynlu da geutaycx kjo ucvox hvm fusc lkbhb fleesgqgj hvm
-ybrtb kxfzyqgnn vr wau crqfs cfvxfn.
-
-#### Hardest
-
-<img src="{{ site.baseurl }}/assets/img/puzzle.png" alt="Easter egg image" width="400"/>
+* All course information on this website is tentative and subject to change. Confirm official deadlines and announcements on [{{ site.platform }}]({{ site.canvas }}) and in class.

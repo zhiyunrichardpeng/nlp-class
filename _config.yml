@@ -1,28 +1,171 @@
-exclude: ['README.md', 'assets/latex/', 'archive', 'venv']
+exclude: ['README.md', 'assets/latex/', 'archive', 'venv', 'manage_homeworks.py', 'generate_docx.py', 'generate_presentation_schedule.py', 'generate_ta_docx.py', 'attendance/', 'grading/', '*.docx', '*.xlsx', '*.csv']
 timezone: US/Pacific
 markdown: kramdown
-coursys: "https://coursys.sfu.ca/2026fa-cmpt-713-x1/"
-forumname: Coursys Discussion Forum
-forum: "https://coursys.sfu.ca/2026fa-cmpt-713-x1/forum/"
-canvas: "none"
-semcode: 1261
-semester: "Fall 2026"
-calendar: "https://calendar.google.com/calendar/ical/qgs97od9ef8t1582k2rqomv5ho%40group.calendar.google.com/public/basic.ics"
-lastday: "Dec 6, 2026"
-midterm: "None"
-instructor: zpa18
-officehour: "On Wednesdays from sept 16 to Nov 29, at 11 - 12 PM, at TASC1 9409, except national holidays."
-tas:
-  - name: "Nima Forouzi"
-    email: nfa23
-    officehour: "Thursdays 6 to 7 PM on [Zoom](https://sfu.zoom.us/j/83421743065)"
-  - name: "Borui Li"
-    email: bla127
-    officehour: "Thursdays 6 to 7 PM on [Zoom](https://sfu.zoom.us/j/83421743065)"
-  - name: "Qinchan Li"
-    email: qla126
-    officehour: "Thursdays 6 to 7 PM on [Zoom](https://sfu.zoom.us/j/83421743065)"
 
+# ==============================================================================
+# SEMESTER & PLATFORM SETTINGS
+# ==============================================================================
+semester: "Spring 2027"
+course_code: "CMPT 713"
+course_level: "Graduate Course"
+semcode: 1271
+calendar_term_dates: "January 5 – April 12, 2027"
+reading_break: "February 15–21, 2027"
+exam_period: "April 14–26, 2027"
+lastday: "April 12, 2027"
+
+# Platform: Canvas ONLY (Coursys and Gradescope are not used)
+platform: "Canvas"
+canvas: "https://canvas.sfu.ca/"
+forumname: "Canvas Discussion Forum"
+forum: "https://canvas.sfu.ca/"
+hwsubmit:
+  name: "Canvas"
+  url: "https://canvas.sfu.ca/"
+
+# Instructor & TAs
+instructor: zpa18
+officehour: "TBD (Spring 2027)"
+tas:
+  - name: "TBD (Spring 2027)"
+    email: "TBD"
+    officehour: "TBD"
+
+# Team policy (shared across Programming Assignments and Final Project)
+group:
+  minsize: 2
+  maxsize: 6
+
+# ==============================================================================
+# PROGRAMMING HOMEWORK BANK (Reusable across semesters)
+# ==============================================================================
+# Toggle `enabled: true` / `false`, rename `label`, or run `py manage_homeworks.py`
+# to reuse any subset of programming homeworks in future semesters without
+# deleting or rewriting homework files.
+programming_homeworks:
+  - id: "hw0"
+    enabled: false
+    label: "HW0"
+    title: "Setup"
+    page: "hw0.html"
+    source_file: "hw0.md"
+    repo_dir: "setup"
+    weight: "0%"
+    startdate: "TBD"
+    deadline: "TBD"
+    report_required: false
+    autograded: true
+  - id: "hw1"
+    enabled: false
+    label: "HW1"
+    title: "Contextual Spell Checking"
+    page: "hw1.html"
+    source_file: "hw1.md"
+    repo_dir: "spellchk"
+    weight: "4%"
+    startdate: "TBD"
+    deadline: "TBD"
+    report_required: false
+    autograded: true
+  - id: "hw2"
+    enabled: false
+    label: "HW2"
+    title: "BERT Finetuning"
+    page: "hw2.html"
+    source_file: "hw2.md"
+    repo_dir: "bertchunker"
+    weight: "4%"
+    startdate: "TBD"
+    deadline: "TBD"
+    report_required: false
+    autograded: true
+  - id: "hw3"
+    enabled: true
+    label: "PA1"
+    title: "Cross Attention (NMT)"
+    page: "hw3.html"
+    source_file: "hw3.md"
+    repo_dir: "neuralmt"
+    weight: "4%"
+    startdate: "Week 7 (Feb 22–26, 2027)"
+    deadline: "Week 9 (Mar 8–12, 2027)"
+    report_required: false
+    autograded: true
+  - id: "hw4"
+    enabled: true
+    label: "PA2"
+    title: "Prefix Tuning for Text Generation"
+    page: "hw4.html"
+    source_file: "hw4.md"
+    repo_dir: "prefixtune"
+    weight: "4%"
+    startdate: "Week 8 (Mar 1–5, 2027)"
+    deadline: "Week 10 (Mar 15–19, 2027)"
+    report_required: false
+    autograded: true
+
+# ==============================================================================
+# ONLINE CONCEPTUAL QUIZZES (Canvas only, unlimited attempts)
+# ==============================================================================
+quizzes:
+  total_weight: "10%"
+  attempts: "Unlimited attempts before each deadline"
+  items:
+    - id: "quiz1"
+      title: "Quiz 1: Language Modeling & Text Classification"
+      out: "Week 1 (Jan 5–8, 2027)"
+      due: "Week 3 (Jan 18–22, 2027)"
+    - id: "quiz2"
+      title: "Quiz 2: Neural Networks & Word Representations"
+      out: "Week 3 (Jan 18–22, 2027)"
+      due: "Week 5 (Feb 1–5, 2027)"
+    - id: "quiz3"
+      title: "Quiz 3: Word2Vec & Sequence Models (HMMs / RNNs)"
+      out: "Week 5 (Feb 1–5, 2027)"
+      due: "Week 7 (Feb 22–26, 2027)"
+    - id: "quiz4"
+      title: "Quiz 4: Transformers, Pretraining & Posttraining"
+      out: "Week 8 (Mar 1–5, 2027)"
+      due: "Week 9 (Mar 8–12, 2027)"
+
+# ==============================================================================
+# FINAL PROJECT TIMELINE & WEIGHTS (39% total)
+# ==============================================================================
+project_dates:
+  total_weight: "39%"
+  launch: "Week 2 (Jan 11–15, 2027)"
+  teams_finalized: "Week 4 (Jan 25–29, 2027)"
+  proposal: "Week 5 (Feb 1–5, 2027)"
+  proposal_weight: "4%"
+  milestone: "Week 10 (Mar 15–19, 2027)"
+  milestone_weight: "5%"
+  video: "Week 13 (Apr 5–12, 2027)"
+  presentation: "Week 13 (Apr 5–12, 2027)"
+  presentation_weight: "10%"
+  presentation_location: "In-class (TBD)"
+  report_code: "Exam Period (Apr 14–26, 2027)"
+  report_code_weight: "20%"
+  submit_platform: "Canvas"
+  submit_url: "https://canvas.sfu.ca/"
+
+# ==============================================================================
+# EXAMS (In-person on CSIL computers; Fall 2026 rules)
+# ==============================================================================
+exams:
+  location: "In-person on CSIL computers (exact room TBD)"
+  rules: "Fall 2026 rules apply: sample exam provided; calculator and one page (double-sided) cheat sheet allowed."
+  midterm:
+    weight: "15%"
+    date: "Week 7 (Feb 22–26, 2027)"
+    focus: "Weeks 1–6 classic NLP/ML concepts and gradient calculations"
+  final:
+    weight: "25%"
+    date: "Exam Period (Apr 14–26, 2027)"
+    focus: "~80–85% Transformers, pretraining, and posttraining (conceptual, quantitative, and diagnostic analysis) + ~15–20% advanced topics, with light continuity from Weeks 1–6 foundations"
+
+# ==============================================================================
+# OPTIONAL SELF-LEARNING TUTORIALS
+# ==============================================================================
 tutorials:
   - tutorial: "0"
     title: "Review of a) probability, linear algebra and calculus and b) useful python/unix commands"
@@ -47,54 +190,3 @@ tutorials:
     title: "Using Transformers in pytorch"
   - tutorial: "10"
     title: "Prompting large language models"
-group:
-  minsize: 2
-  maxsize: 3
-hwdates:
-  - hw: "0"
-    startdate: "Sep 9, 2026"
-    deadline: "Sep 18, 2026"
-    hwc-url: "https://coursys.sfu.ca/2026fa-cmpt-713-x1/"
-  - hw: "1"
-    startdate: "Sep 18, 2026"
-    deadline: "Oct 7, 2026"
-    hwc-url: "https://coursys.sfu.ca/2026fa-cmpt-713-x1/"
-  - hw: "2"
-    startdate: "Oct 7, 2026"
-    deadline: "Oct 23, 2026"
-    hwc-url: "https://coursys.sfu.ca/2026fa-cmpt-713-x1/"
-  - hw: "3"
-    startdate: "Oct 23, 2026"
-    deadline: "Nov 6, 2026"
-    hwc-url: "https://coursys.sfu.ca/2026fa-cmpt-713-x1/"
-  - hw: "4"
-    startdate: "Oct 30, 2026"
-    deadline: "Nov 25, 2026"
-    hwc-url: "https://coursys.sfu.ca/2026fa-cmpt-713-x1/"
-  - hw: "project"
-    report-submit-name: "Coursys"
-    startdate: "Oct 23, 2026"
-    deadline: "Dec 13, 2026"
-    time: "12:30 PM – 2:20 PM"
-    location: "In-class"
-    abstract: "Oct 28, 2026"
-    proposal: "Oct 28, 2026"
-    proposal-submit-url: "https://coursys.sfu.ca/2026fa-cmpt-713-x1/"
-    milestone: "Nov 25, 2026"
-    milestone-submit-url: "https://coursys.sfu.ca/2026fa-cmpt-713-x1/"
-    poster: "Dec 4, 2026"
-    video: "Dec 2, 2026"
-    video-submit-url: "https://coursys.sfu.ca/2026fa-cmpt-713-x1/"
-    report-submit-url: "https://coursys.sfu.ca/2026fa-cmpt-713-x1/"
-hwsubmit:
-  name: "Coursys"
-  url:  "https://coursys.sfu.ca/2026fa-cmpt-713-x1/"
-hwp-report-submit:
-  name: "Coursys"
-  url:  "https://coursys.sfu.ca/2026fa-cmpt-713-x1/"
-  specify-group-url: "https://www.youtube.com/watch?v=N2LtHmdu09c"
-hwc01: "Coursys"
-hwcsubmit01:
-  name: "Coursys"
-  url:  "https://coursys.sfu.ca/2026fa-cmpt-713-x1/"
-hwc: "Coursys"

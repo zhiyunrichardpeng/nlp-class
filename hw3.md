@@ -1,27 +1,16 @@
 ---
-layoue: default
+layout: default
 img: rosetta
 img_link: "http://en.wikipedia.org/wiki/Rosetta_Stone"
 caption: Jean-François Champollion used word alignment (starting with the word Ptolemy) to decipher Egyptian hierogyphics.
-title: Homework 3 | Cross Attention
+title: PA1 | Cross Attention (NMT)
 active_tab: homework
+hw_id: hw3
 ---
 
-# Homework 3
+{% include hw_header.html %}
 
-<span class="text-info">Start on {{ site.hwdates[3].startdate }}</span> |
-<span class="text-warning">Due on {{ site.hwdates[3].deadline }}</span>
-
-## Conceptual question
-
-<span class="text-info">Out on {{ site.hwdates[3].startdate }}</span> 
-{% if site.hwdates[3].hwc-url %}
-<span>Posted on [{{site.hwc}}]({{ site.hwdates[3].hwc-url }}).</span> 
-{% endif %}
-
-Please submit your conceptual question to Gradescope and your programming question to Coursys.
-
-# Programming Homework 3: Attention
+## Programming Task: Cross Attention for Neural Machine Translation
 
 
 ## Getting Started
@@ -213,8 +202,12 @@ with a subset of dev (say first 100 samples), you can do that.
 
 You must create the following files:
 
-* `answer/neuralmt.py` -- this is your solution to the homework. start by copying `default.py` as explained below.
-* `answer/neuralmt.ipynb` -- this is the iPython notebook that will be your write-up for the homework.
+* `answer/neuralmt.py` -- this is your solution to the assignment. Start by copying `default.py` as explained above.
+{% if current_hw.report_required %}
+* `answer/neuralmt.ipynb` -- this is the iPython notebook that will be your write-up for the assignment.
+{% else %}
+* *(No written report or notebook write-up is required in {{ site.semester }} — this assignment is auto-graded only.)*
+{% endif %}
 
 ## Run your solution on the data files
 
@@ -245,65 +238,67 @@ In particular use the log file to check your output evaluation:
 The performance on `data/input/test.txt` will not be shown.  We will
 evaluate your output on the test input after the submission deadline.
 
+{% if current_hw.report_required %}
 ## Preparing your python notebook to clearly document what you have done
 
 You should prepare a clear summary of what you did in this assignment.  For your documentation and analysis should be organized into clear sections, with grammatical English (full sentences).  Use figures, graphs, tables to compare results of different experiments.  
 
 The documentation and analysis in your python notebook should include the following:
-<!-- * Group name with names of group members -->
 * A short **description of the task** (e.g. the problem you are solving) in your own words.  Make sure to indicate what is the expected input and output.   
 * Short description of your method 
 * Results (both quantitative and qualitative) comparing your method to the baseline (default) solution.   For  qualitative results, you should include some illustrative examples of the baseline vs your solution. For quantitative results, you would present tables/figures comparing how well the different methods performed (e.g. report and compare the accuracy of the baseline and your method). 
 * Discussion of alternative methods you tried and how well they worked (or didn't work)
-<!-- * Breakdown of contributions by each group member -->
+{% endif %}
 
-<!-- You can optionally prepare a short (1-2 pages) pdf.  Your report should be submitted as `report.pdf` to  to [{{site.hwp-report-submit.name}}]({{site.hwdates[3].hwp-report-submit-url}}).
-Using LaTex for preparing your reports is recommended (see [Overleaf](https://www.overleaf.com) for online editing of LaTex documents), but not required. -->
+## Submit your assignment on {{ site.hwsubmit.name }}
 
-## Submit your homework on {{ site.hwsubmit.name }}
-
-Once you are done with your homework submit all the relevant materials
-to {{ site.hwsubmit.name }} for evaluation.
+Once you are done, submit your files on [{{ site.hwsubmit.name }}]({{ site.hwsubmit.url }}) as a group submission (team of {{ site.group.minsize }}–{{ site.group.maxsize }} students).
 
 ### Create output.zip
 
-Once you have a working solution in `answer/neuralmt.py` create
-the `output.zip` for upload to Coursys using:
+Once you have a working solution in `answer/neuralmt.py`, create `output.zip` for upload to {{ site.hwsubmit.name }} using:
 
     python3 zipout.py
 
 ### Create source.zip
 
-To create the `source.zip` file for upload to {{ site.hwsubmit.name }} do:
+To create `source.zip` for upload to {{ site.hwsubmit.name }} do:
 
     python3 zipsrc.py
 
 You must have the following files or `zipsrc.py` will complain about it:
 
-* `answer/neuralmt.py` -- this is your solution to the homework. start by copying `default.py` as explained below.
-* `answer/neuralmt.ipynb` -- this is the iPython notebook that will be your write-up for the homework.
-
-In addition, each group member should write down a short description of what they
-did for this homework in `answer/README.username`.
+* `answer/neuralmt.py` -- this is your solution to the assignment.
+{% if current_hw.report_required %}
+* `answer/neuralmt.ipynb` -- this is the iPython notebook that will be your write-up for the assignment.
+{% endif %}
 
 ### Upload to {{ site.hwsubmit.name }}
 
-Go to `Programming Homework 3` on {{ site.hwsubmit.name }} and do a group submission:
+Go to `{{ current_hw.label }}: {{ current_hw.title }}` on [{{ site.hwsubmit.name }}]({{ site.hwsubmit.url }}) and submit as a group:
 
-* Upload `output.zip` and `source.zip` to [{{ site.hwsubmit.name }}]({{ site.hwsubmit.url }}/+hwp3/)
-* Make sure your `source.zip` matches your Github repository.
+* Upload `output.zip` and `source.zip` to [{{ site.hwsubmit.name }}]({{ site.hwsubmit.url }}).
+* Make sure your `source.zip` matches your team's GitHub repository.
+{% if current_hw.report_required %}
 * Make sure you have documented your approach and analysis in `answer/neuralmt.ipynb` (which serves as your report).
-* Make sure each member of your group has documented their contribution to this homework in `answer/README.username` where `username` is your CSIL/Github username.
+* Make sure each member of your group has documented their contribution in `answer/README.username`.
+{% else %}
+* **No written report is required** — grading is **auto-graded** based on your `output.zip` (dev/test BLEU scores) and valid code in `source.zip`.
+{% endif %}
 
 ## Grading
 
+{% if current_hw.report_required %}
 The grading is split up into the following components:
 
 * dev scores (see Table below)
 * test scores (see Table below)
 * Documentation and analysis quality in the iPython notebook
-* Code content and quality 
-* Check if each group member has a `answer/README.username`.
+* Code content and quality
+* Check if each group member has an `answer/README.username`.
+{% else %}
+This assignment is **auto-graded only** (no written report required), evaluated using your dev and test BLEU scores (see Table below) with verification against `source.zip`.
+{% endif %}
 
 Your F-score should be equal to or greater than the score listed for the corresponding marks.
 

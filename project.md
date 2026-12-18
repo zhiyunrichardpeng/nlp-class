@@ -7,240 +7,93 @@ title: "Project"
 active_tab: project
 ---
 
-# Final Project
+# Final Project ({{ site.project_dates.total_weight }} of Course Grade)
 
-<span class="text-info">Start by {{ site.hwdates[5].startdate }} or earlier</span> |
-<span class="text-warning">Due on {{ site.hwdates[5].deadline }}</span>
+<span class="text-info"><strong>Launched:</strong> {{ site.project_dates.launch }}</span> |
+<span class="text-warning"><strong>Final Report &amp; Code Due:</strong> {{ site.project_dates.report_code }}</span>
 
-The class project is an opportunity for you to apply your newly acquired skills in NLP towards an in-depth application and/or research problem.
-Your project should aim to answer a scientific question and provide some kind of scientific knowledge gain similar to typical NLP research papers.
+The class project is an opportunity for you to apply your graduate NLP and LLM skills towards an in-depth application and/or research problem. Your project should aim to answer a scientific question and provide genuine experimental or theoretical insight similar to typical NLP research papers.
+
+All project deliverables are submitted and graded exclusively on **[{{ site.project_dates.submit_platform }}]({{ site.project_dates.submit_url }})** (Coursys and Gradescope are not used).
+
+## Team Size, Scope &amp; Accountability Policy
+
+* **Team size**: **{{ site.group.minsize }}–{{ site.group.maxsize }} students** per team, formed starting in **Week 2** (finalized by Week 4).
+* **Shared team across coursework**: You remain in the **same team** for both the programming assignments (PA1–PA2) and the final project.
+* **Deliverables scaled to team size**: Larger teams (e.g., 4–6 members) are welcome to pursue more ambitious research projects, with **proportionally higher expectations for project scope, experimental depth, and deliverables**.
+* **Individual contributions &amp; free-rider penalty**: Every project submission must include a clear **Breakdown of Contributions** describing what each team member did. TAs carefully review these contribution descriptions during grading, and **free-riders will receive grade penalties** (reduced individual marks).
 
 ## Project Ideas
 
+Pick a topic you are passionate about and ensure you have a well-defined dataset and evaluation protocol.
 
-You should pick something you are passionate about or something you find interesting.  When selecting a project, you should make sure that you can find an well-defined dataset that you can use for your project.
+Below is a reference list of [project proposals](https://1sfu-my.sharepoint.com/:w:/g/personal/zpa18_sfu_ca/IQDCRv1c6SI7S4r2kZUM5WjiAa3ffDGkJ5pjVHR0z3sdw6k?e=EFqjLT) (including low-resource/Indigenous language processing and multimodal/physically based AI directions).
 
-Below is a list of final [project proposals](https://1sfu-my.sharepoint.com/:w:/g/personal/zpa18_sfu_ca/IQDCRv1c6SI7S4r2kZUM5WjiAa3ffDGkJ5pjVHR0z3sdw6k?e=EFqjLT) for the course. Several projects focus on low-resource language processing (specifically Canadian Indigenous languages) and multimodal applications that intersect with physically based facial animation. These projects offer opportunities to build datasets, pipelines, and validation metrics with real-world research applications.
-
-Possible projects types include:
-* Re-implementing / rereproducing a recent paper
-* Applying an existing neural model to a new task
-* Implementing a complex neural architecture
-* Proposing a new neural model or a new variation of an existing model
+Possible project types include:
+* Re-implementing / reproducing a recent paper and conducting systematic ablations
+* Applying or adapting an existing neural/LLM architecture to a new task or domain
+* Designing and evaluating a new model, alignment/posttraining method, or reasoning pipeline
 * Proposing a new training, optimization, or evaluation scheme
-* Experimental and/or theoretical analysis of a NLP model
+* Experimental and/or theoretical analysis of an NLP or multimodal model
 
-For interesting project ideas, consider reading papers at top publishing venues for
-* NLP: ACL, EMNLP, TACL, NAACL, EACL (see [http://www.aclweb.org/anthology/](http://www.aclweb.org/anthology/) for many NLP publications)
-* Machine learning: NeurIPS, ICLR, ICML 
+For inspiration, browse recent papers at top venues:
+* NLP: ACL, EMNLP, TACL, NAACL, EACL ([ACL Anthology](https://aclanthology.org/))
+* Machine Learning: NeurIPS, ICLR, ICML
+* Past student projects: [past terms]({{ site.baseurl }}/project_titles.html) and [Stanford CS224n](https://nlp.stanford.edu/courses/cs224n/)
+* Datasets &amp; tools: [Resources]({{ site.baseurl }}/resources.html)
 
-You can also check out the titles of group projects from [past terms](project_titles) or final projects from [Stanford CS224n](https://nlp.stanford.edu/courses/cs224n/) for inspiration.
+## Project Deliverables &amp; Timeline
 
-See [Resources](Resources) for various tools and datasets.
+### 1. Project Proposal ({{ site.project_dates.proposal_weight }} — Due {{ site.project_dates.proposal }})
 
-## Project Submission
+Submit a PDF (`proposal.pdf`, 1–2 pages in [ACL/EMNLP conference format](https://github.com/acl-org/acl-style-files) — [Overleaf template](https://www.overleaf.com/latex/templates/association-for-computational-linguistics-acl-conference/jvxskxpnznfj)) on [{{ site.project_dates.submit_platform }}]({{ site.project_dates.submit_url }}) covering:
 
-### Project title and abstract (due on {{ site.hwdates[5].abstract }})
+* **Problem Statement &amp; Motivation**: Target task, specific research question/aspect you aim to improve, and motivation.
+* **Related Work**: Brief survey of relevant papers (with BibTeX citations) and how your work relates to them.
+* **Approach**: Algorithms, models, and training/alignment/evaluation methods you plan to use.
+* **Experimental Setup**: Datasets, implementation plan (what is reused vs. original), evaluation metrics, and baselines.
+* **Timeline &amp; Work Breakdown**: Planned milestone goals and clear allocation of responsibilities across all team members (scaled appropriately to your team size of {{ site.group.minsize }}–{{ site.group.maxsize }}).
 
-For your project, please submit a Title and an Abstract 
-that describes what topic/problem your group will work on, the scope of the project 
-and the data you plan to use.
-The title/abstract is not graded, but you will receive feedback on the feasibility of the project. 
+### 2. Project Milestone ({{ site.project_dates.milestone_weight }} — Due {{ site.project_dates.milestone }})
 
-To submit, go to [{{ site.hwsubmit.name }}]({{ site.hwsubmit.url }}). Under the `Project Abstract`
-activity, enter your Title and Abstract. Your abstract should
-be about 250 words (please definitely use less than 1000 words).
+Submit a PDF (`milestone.pdf`, 3–6 pages in ACL/EMNLP format) on [{{ site.project_dates.submit_platform }}]({{ site.project_dates.submit_url }}) describing your progress so far and concrete plans for the final 3 weeks:
 
-### Project proposal (due on {{ site.hwdates[5].proposal }})
+* **Progress &amp; Challenges**: Completed pipeline/baselines, data analysis, and issues encountered.
+* **Preliminary Results**: Initial quantitative/qualitative findings and error analysis.
+* **Remaining Plan**: Concrete experiments and deliverables planned before Week 13 presentations.
+* **Breakdown of Contributions**: Updated summary of each team member's contributions to date.
 
-For your project proposal please submit a PDF file that describes
-what problem you plan to work on, what data you will use, and the basic approach you plan to take.
+### 3. Video &amp; Live Presentation ({{ site.project_dates.presentation_weight }} — {{ site.project_dates.presentation }})
 
-The project proposal PDF should be 1-2 pages in the style of a conference (e.g. ACL/EMNLP) submission.  Your project milestone and final report should use the same template.  Links to acceptable templates are below:
-* [ACL style download](https://github.com/acl-org/acl-style-files)
-* [ACL style template Overleaf](https://www.overleaf.com/latex/templates/association-for-computational-linguistics-acl-conference/jvxskxpnznfj)
+* **Live Presentations**: Held in-class during **Week 13** ({{ site.project_dates.presentation_location }}; exact schedule and time slots will be posted on Canvas). During the live presentations, **the instructor takes live evaluation notes and sends them to the TA**.
+* **Project Video**: Due in Week 13 prior to the live presentations (exact deadline and length guidelines posted on Canvas). Submit an accessible video link (OneDrive, Google Drive, or YouTube) or upload via Canvas as instructed.
+* **Unified TA Grading**: The TA grades **Video &amp; Live Presentation (10%)** together with **Final Report &amp; Code (20%)** during the Exam Period, combining the instructor's live presentation notes with your submitted video, report, and code.
 
-Make sure the following points are in your proposal.
+### 4. Final Project Report &amp; Code ({{ site.project_dates.report_code_weight }} — Due {{ site.project_dates.report_code }})
 
-* Problem Statement and Motivation 
-    * which NLP task do you plan to do; 
-    * which aspect of the problem / task did your group plan to work on (accuracy, interpretability, etc.); 
-    * provide some reasons for your choice
-* Related Work
-    * Briefly describe existing related work (with citations) and how your work relates to it.  Will your project be a re-implementation of a paper?  Will your project be an attempt to replicate a set of experiments / findings in a paper?  Will you be attempting to try something that wasn't previously tried?
-* Approach 
-    * Describe the algorithms and machine learning models you plan to use in your project. 
-    * Using equations is not necessary but if you do, use a clear mathematical style to explain your model(s).
-* Experimental setup
-    * Data: which datasets you will use?  If you plan on collecting your own data, describe what data collection protocol you will follow. 
-    * Implementation: How will you implement your model?  What existing code you will exploit, what will you implement yourself?
-    * Evaluation: What evaluation metric will you use?
-    * Comparison: What different baselines and/or variation of your approach will you compare?
-* Timeline and work breakdown
-    * What do you plan to achieve by the milestone?  
-    * How will the work be allocated between the team members?
-* Reference - provide references using BibTex 
+Submit the following on [{{ site.project_dates.submit_platform }}]({{ site.project_dates.submit_url }}) under `Final Project Report & Code`:
 
-<!-- Go to [{{ site.hwsubmit.name }}]({{ site.hwsubmit.url }}). Under the `Project Proposal`
-activity submit the following files:
+* **`report.pdf`**: Final research report in ACL/EMNLP conference format, including:
+  * **Introduction**: Problem motivation, objectives, and key findings.
+  * **Related Work**: Relevant prior literature with BibTeX references.
+  * **Approach**: Clear explanation of models/algorithms (with mathematical notation and diagrams) and explicit disclosure of any external code/models used.
+  * **Experiments &amp; Analysis**: Datasets, baselines, metrics, quantitative tables/plots, qualitative examples, and ablations.
+  * **Conclusion &amp; Limitations**: Key takeaways, limitations, and future directions.
+  * **Breakdown of Contributions (Required)**: Detailed, honest breakdown of each team member's individual contributions. *TAs review this section during grading, and free-riders will incur grade penalties.*
+* **`source.zip`** (and GitHub repository link): Your source code, `project.ipynb` (if applicable), `requirements.txt`, and clear instructions to reproduce results. Do not include large datasets or model weights in the zip file (link to SFU Vault / Hugging Face / cloud storage if needed).
+* **`output.zip`** (if applicable): Evaluation scripts and test outputs needed to verify reported results.
 
-* `proposal.pdf`: this is the project proposal report  -->
+Helpful presentation guides: [CS224u Presenting Your Work (PDF)]({{ site.baseurl }}/assets/cached/cs224u/cs224u-2019-presenting.pdf) and [video tutorial](https://www.youtube.com/watch?v=WXLb4h2A724).
 
-Please upload your `proposal.pdf` to [{{site.hwdates[5].report-submit-name}}]({{site.hwdates[5].proposal-submit-url}}) `Project Proposal`.  
+There are **no grace days** for project deliverables — please submit early and verify your uploads on Canvas.
 
-<!-- Go to [Canvas]({{ site.canvas }}). Under the `Project Proposal`
-assignment submit your `proposal.pdf` -->
+## Project Grading Framework ({{ site.project_dates.total_weight }} Total)
 
-
-### Project milestone (due on {{ site.hwdates[5].milestone }})
-
-For your project milestone please submit a PDF file that describes
-progress you made so far on your project and plans for the remainder.
-For the final write-up you will need to also submit your code, so we encourage
-to get started early and submit preliminary code and results with the milestone.
-
-The project milestone PDF should be 3-6 pages in the style of a conference (e.g. ACL/EMNLP) submission.  Your final report should use the same template.  Links to acceptable templates are below:
-* [ACL style download](https://github.com/acl-org/acl-style-files)
-* [ACL style template Overleaf](https://www.overleaf.com/latex/templates/association-for-computational-linguistics-acl-conference/jvxskxpnznfj)
-
-Make sure the following points are covered.
-* Progress
-    * What have you achieved so far?
-    * Are there any issues you encountered?
-* Plans
-    * What are the remaining steps?
-    * Do you have any plans for addressing challenges or issues?
-* Data
-    * What did you find out about the data so far?
-* Results
-    * Summary of preliminary results
-    * Remaining results that you plan to produce
-
-A good structure for the milestone report will include the following sections.  It can then also serve as a draft for your final project write-up.
-* Introduction 
-    * Motivate the problem, describe your goals, and highlight your findings (if you have findings)
-* Related Work
-    * Briefly describe existing related work (with citations) and how your work relates to it
-* Approach 
-    * Provide details on your main approach and baselines.  Be specific.  Make clear what part is original, what code you are writing yourself, what code you are using that is taken from elsewhere (homework, github, etc)
-* Experiments 
-    * Describe the **dataset** (provide some information about the data such as statistics and analysis).
-    * Describe the **evaluation metrics** you will be using. 
-    * Describe what experiments you plan to run and/or any results you have so far.  
-    * Also provide training details, training times, etc. (if you have preliminary experiements) 
-* Future Work 
-    * What is your plan for the rest of the project?  
-* Reference - provide references using BibTex 
-
-Grading of the milestone will be based on the progress and the quality of writing.  
-
-<!-- Go to [Canvas]({{ site.canvas }}). Under the `Project Milestone`
-assignment submit your `milestone.pdf` -->
-
-Please upload your `milestone.pdf` to [{{site.hwdates[5].report-submit-name}}]({{site.hwdates[5].milestone-submit-url}}) `Project Milestone`.  
-
-Optionally, you can go to [{{ site.hwsubmit.name }}]({{ site.hwsubmit.url }}). Under the `Project Milestone`
-activity upload `source.zip` and `output.zip` for your project.  These will not be graded. 
-<!-- submit the following files: -->
-
-<!-- * `milestone.pdf`: this is the project milestone report
-
-Optionally, you can also upload `source.zip` and `output.zip` for your project.  These will not be graded. -->
-
-### Project Presentation and Video
-
-* **Final Project Presentations**:
-    * Time: {{ site.hwdates[5].poster }} ({{ site.hwdates[5].time }}), {{ site.hwdates[5].location }}.
-    * Shared PPT slides and presentation sequence: [Presentation Slides & Sequence](https://1sfu-my.sharepoint.com/:f:/g/personal/zpa18_sfu_ca/IgA5uRZsX7s3QqK-7oinOYWIAZ0WSIEKwxSJ3N23jo4N7sY?e=6hCEHa)
-    * Each group has a scheduled slot of 2 minutes for presentation plus 30 seconds for Q&A and transition.
-* **Project Video (due on {{ site.hwdates[5].video }})**:
-    * Due 2 days before the presentation (Dec 2, 2026).
-    * Length: Same length as the presentation (2 minutes).
-    * Format: Provide an accessible OneDrive link, Google Drive link, or YouTube link.
-
-### Project Write-up (due on {{ site.hwdates[5].deadline }})
-
-You must submit your project write-up as a PDF document.
-In addition you must submit a Python notebook `project.ipynb` and your source
-code for your project in your Github repository:
-
-    git@csil-git1.cs.surrey.sfu.ca:USER/nlpclass-{{ site.semcode }}-g-GROUP.git
-
-Put all your project files into the directory `project` in your
-Github repository.
-
-Make sure you have a `requirements.txt` file for your project 
-so that we can use a virtual environment to run your code.
-
-Your Python notebook must be called `project.ipynb`. 
-
-In addition to writing code for a good project submission, the description of
-what you did for your project as a PDF report is also a very important 
-part of your project submission. The PDF writeup should have
-the following sections and **must** cover the following information:
-
-* Introduction 
-    * Which aspect of the problem / task did your group choose to improve and reasons for your choice.
-* Approach 
-    * Describe the algorithms and machine learning models used in your project. Use clear mathematical notation and diagrams to explain your model(s).
-* Experiments 
-    * Data - What data was used? how was it used? Is there anything interesting about the data?
-    * Implementation - What code did you use? Did you implement everything by yourself?  If you used homework code, which homework code you used in your project. Provide exactly which code was used in your project not written by your group (e.g. use of an aligner from an open-source project).
-    * Evaluation: Describe what kind of evaluation you are doing, what metrics you are using
-    * Methods being compared: which methods you are comparing against each other?
-    * Results: Include a detailed comparison of different method and analysis of the results.  Did you improve over the baseline. Why or why not?
-* Conclusion
-    * What did you learn from your experiments?
-    * What could be fixed in your approach. 
-    * What you did not have time to finish, but you think would be a useful addition to your project.
-* Breakdown of Contributions
-    * Provide a clear breakdown of individual contributions made by each group member.
-* References
-    * Provide references using BibTex
-
-Please read this [guide to presenting your work](assets/cached/cs224u/cs224u-2019-presenting.pdf). Also available is a [video tutorial covering the same material](https://www.youtube.com/watch?v=WXLb4h2A724).
-
-### Submit your project on {{ site.hwsubmit.name }}
-
-<!-- Go to [Gradescope]({{ site.gradescope }}). Under the `Final Project Report`
-assignment submit your `report.pdf` -->
-
-Please upload your `report.pdf` to [{{site.hwdates[5].report-submit-name}}]({{site.hwdates[5].report-submit-url}}) `Final Project Report`.  
-
-To submit your code and output, go to [{{ site.hwsubmit.name }}]({{ site.hwsubmit.url }}). Under the `Final Project Report`
-activity submit the following files:
-* `report.pdf`: this is the final project report
-* `source.zip`: this zip file should contain your iPython notebook and only the source code you have written (along with a requirements.txt for a virtualenv). Do not include any data files in this zipfile. Please also include a README.username file as you have done for all your homeworks in this zip file.
-* `output.zip`: output of your project implementation on a dataset. please include the evaluation code and references to allow us to check the evaluation you present in your write-up. Note this should only be your output on the test data file of some dataset plus any evaluation code and clear instructions on how to run the evaluation script.  Do not include large models or data in this zip file.  If you have large models or data that you need to share with us, please put them in a networked file storage (e.g. SFU vault) and provide a link and/or instructions for downloading the data and/or models.
-
-<!-- For the convenience of the TAs, you can do a duplicate submission of your `report.pdf` under the `Final Project` (in addition to `Final Project Report`).  -->
-
-The instructions for submission and development are provided in more detail in [Homework 0](hw0.html).
-
-There are **no grace days** for project submission! So submit early and often.
-
-That's it. You are done with your Final Project!
-
-## Grading of Final Project Work
-
-The final projects for this course will be graded using the following criteria:
-
-* Originality 
-* Substance (amount of work done for the project)
-* Well documented use of prior results from research papers
-* Clarity of the writing, code and documentaiton quality
-* Quality of experimental design
-* Quality of evaluation and results
-* Theoretical insights / Practical insights
-* Group work (did the group work effectively together)
-* Overall score (based on the above criteria, but can include other factors like overall polish or creativity)
-
-## Project Grading Framework
-
-The project marks are distributed as follows:
-
-* Proposal. Project proposal. 20 marks (see the section on _Project Proposal_ for grading details)
-* Milestone. Description of progress and project plans. 20 marks (see the section on _Project Milestone_ for grading details)
-* Work. Work done in the project. Results obtained. 14 marks (see the section on _Grading of the Final Project Work_ for grading details) 
-* Report. Description and analysis of what was done. 26 marks (see the section on _Project Write-up_  for grading details)
-* Poster. Performance at the online poster session and presentation quality. 20 marks (for video and presentation)
+| Component | Course Weight | Timeline &amp; Evaluation |
+| :--- | :---: | :--- |
+| **Project Proposal** | {{ site.project_dates.proposal_weight }} | Due {{ site.project_dates.proposal }} (Canvas) |
+| **Project Milestone** | {{ site.project_dates.milestone_weight }} | Due {{ site.project_dates.milestone }} (Canvas) |
+| **Video &amp; Live Presentation** | {{ site.project_dates.presentation_weight }} | {{ site.project_dates.presentation }} — Live talks in Wk 13 (instructor takes notes &amp; sends to TA); graded by TA together with Report &amp; Code |
+| **Final Report &amp; Code** | {{ site.project_dates.report_code_weight }} | Due {{ site.project_dates.report_code }} (Canvas) — Unified TA grading with Video &amp; Live Presentation |
+| **Total** | **{{ site.project_dates.total_weight }}** | Evaluated on originality, technical substance (scaled to team size), experimental rigor, clarity, and individual contributions |
+{: .table}

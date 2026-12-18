@@ -52,22 +52,22 @@
               <a class="dropdown-toggle" data-toggle="dropdown" href="#">Syllabus<span class="caret"></span></a>
               <ol class="dropdown-menu">
                 <li><a href="{{site.baseurl}}/schedule.html">Schedule</a></li>
-                <li><a href="{{site.baseurl}}/syllabus.html">Syllabus (not maintained in 2026 fall)</a></li>
+                <li><a href="{{site.baseurl}}/syllabus.html">Syllabus (reference archive)</a></li>
               </ol>
             </li>
-             <li id="homework">
+            <li id="homework">
               <a class="dropdown-toggle" data-toggle="dropdown" href="#">Homework <span class="caret"></span></a>
               <ol class="dropdown-menu">
-                <li><a href="{{site.baseurl}}/hw0.html">0. Setup</a></li>
-                <li><a href="{{site.baseurl}}/hw1.html">1. Contextual Spell Checking</a></li>
-                <li><a href="{{site.baseurl}}/hw2.html">2. BERT Finetuning</a></li>
-                <li><a href="{{site.baseurl}}/hw3.html">3. Cross Attention</a></li>
-                <li><a href="{{site.baseurl}}/hw4.html">4. Prompt Tuning for Text Generation</a></li>
+                {% for hw in site.programming_homeworks %}
+                  {% if hw.enabled %}
+                <li><a href="{{site.baseurl}}/{{ hw.page }}">{{ hw.label }}. {{ hw.title }}</a></li>
+                  {% endif %}
+                {% endfor %}
               </ol>
             </li>
-             
-            <li id="project"><a href="project.html">Project</a></li>
-            <li id="resources"><a href="resources.html">Resources</a></li>
+
+            <li id="project"><a href="{{site.baseurl}}/project.html">Project</a></li>
+            <li id="resources"><a href="{{site.baseurl}}/resources.html">Resources</a></li>
             <li id="faq"><a href="{{site.baseurl}}/faq.html">FAQ</a></li>
           </ul>
         </nav>

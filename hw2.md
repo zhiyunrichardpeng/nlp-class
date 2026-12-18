@@ -2,25 +2,14 @@
 layout: default
 img: bratconll2k
 caption: Explore phrasal chunking interactively using Brat
-title: Homework 2 | BERT Finetuning for Robust Phrasal Chunking
+title: Homework | BERT Finetuning for Robust Phrasal Chunking
 active_tab: homework
+hw_id: hw2
 ---
 
-# Homework 2
+{% include hw_header.html %}
 
-<span class="text-info">Start on {{ site.hwdates[2].startdate }}</span> |
-<span class="text-warning">Due on {{ site.hwdates[2].deadline }}</span>
-
-## Conceptual question
-
-<span class="text-info">Out on {{ site.hwdates[2].startdate }}</span> 
-{% if site.hwdates[2].hwc-url %}
-<span>Posted on [{{site.hwc}}]({{ site.hwdates[2].hwc-url }}).</span> 
-{% endif %}
-
-Please submit your conceptual question to Gradescope and your programming question to Coursys.
-
-# Programming Homework 2: BERT Finetuning for Robust Phrasal Chunking
+## Programming Task: BERT Finetuning for Robust Phrasal Chunking
 
 ## Getting Started
 
@@ -45,8 +34,6 @@ Use Python 3.10 or later. On Linux/macOS, create and activate the environment:
     python3.10 -m venv venv
     source venv/bin/activate
     python -m pip install -r requirements.txt
-
-If Python 3.10 is not your executable's name, substitute your installed Python 3.10-or-later executable. On later sessions, activate the existing environment again.
 
 On Windows PowerShell, you can use the environment directly:
 

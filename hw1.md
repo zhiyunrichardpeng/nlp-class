@@ -2,25 +2,14 @@
 layout: default
 img: 20news_tsne
 caption: "t-Distributed Stochastic Neighbor Embedding (t-SNE) is a technique that is commonly used for the visualization of high-dimensional data such as 100d or 300d word vectors."
-title: Homework 1 | Contextual Spell Checking
+title: Homework | Contextual Spell Checking
 active_tab: homework
+hw_id: hw1
 ---
 
-# Homework 1
+{% include hw_header.html %}
 
-<span class="text-info">Start on {{ site.hwdates[1].startdate }}</span> |
-<span class="text-warning">Due on {{ site.hwdates[1].deadline }}</span>
-
-## Conceptual question
-
-<span class="text-info">Out on {{ site.hwdates[1].startdate }}.</span> 
-{% if site.hwdates[1].hwc-url %}
-<span>Posted on [{{site.hwc01}}]({{ site.hwdates[1].hwc-url }}).</span> 
-{% endif %}
-
-Please submit your conceptual question to Gradescope and your programming question to Coursys.
-
-# Programming Homework 1: Contextual Spell Checking
+## Programming Task: Contextual Spell Checking
 
 ### Getting Started
 

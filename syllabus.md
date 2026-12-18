@@ -3,13 +3,13 @@ layout: default
 img: artsrouni
 img_link: http://www.hutchinsweb.me.uk/IJT-2004.pdf
 caption: "Georges Artsrouni's mechanical brain, a translation device patented in 1933 in France."
-title: Syllabus (not maintained in 2026 fall)
+title: Syllabus (reference archive)
 active_tab: syllabus
 ---
 
-## Syllabus (not maintained in 2026 fall)
+## Syllabus (reference archive — see Schedule for {{ site.semester }})
 
-The syllabus is not maintained in 2026 fall. Lecture notes are from prior years and are subject to change. Updated lecture notes will be posted after the lecture.
+For the current **{{ site.semester }} ({{ site.course_code }})** weekly topics, deadlines, and readings, please use the [Schedule]({{ site.baseurl }}/schedule.html) page and [{{ site.platform }}]({{ site.canvas }}). The topic archive below contains reference lecture notes and readings from prior offerings.
 
 <style type="text/css">
     .bs-example{

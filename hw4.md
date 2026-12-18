@@ -3,25 +3,14 @@ layout: default
 img: loch_fyne
 img_link: "https://aclanthology.org/W17-5525.pdf"
 caption: Pictorial representation of the meaning representation for the E2E table to text generation task
-title: Homework 4 | Prefix Tuning for Text Generation
+title: PA2 | Prefix Tuning for Text Generation
 active_tab: homework
+hw_id: hw4
 ---
 
-# Homework 4
+{% include hw_header.html %}
 
-<span class="text-info">Start on {{ site.hwdates[4].startdate }}</span> |
-<span class="text-warning">Due on {{ site.hwdates[4].deadline }}</span>
-
-## Conceptual question
-
-<span class="text-info">Out on {{ site.hwdates[4].startdate }}</span> 
-{% if site.hwdates[4].hwc-url %}
-<span>Posted on [{{site.hwc}}]({{ site.hwdates[4].hwc-url }}).</span> 
-{% endif %}
-
-Please submit your conceptual question to Gradescope and your programming question to Coursys.
-
-# Programming Homework 4: Prefix Tuning for Text Generation
+## Programming Task: Prefix Tuning for Text Generation
 
 
 ## Getting Started
@@ -272,8 +261,12 @@ on the discussion board and it is approved by the instructor.
 
 You must create the following files:
 
-* `answer/prefixtune.py` -- this is your solution to the homework. start by copying `default.py` as explained above.
-* `answer/prefixtune.ipynb` -- this is the iPython notebook that will be your write-up for the homework.
+* `answer/prefixtune.py` -- this is your solution to the assignment. Start by copying `default.py` as explained above.
+{% if current_hw.report_required %}
+* `answer/prefixtune.ipynb` -- this is the iPython notebook that will be your write-up for the assignment.
+{% else %}
+* *(No written report or notebook write-up is required in {{ site.semester }} — this assignment is auto-graded only.)*
+{% endif %}
 
 ## Run your solution on the data files
 
@@ -305,65 +298,69 @@ In particular use the log file to check your output evaluation:
 The BLEU score on `data/input/test.txt` will not be shown.  We will
 evaluate your output on the test input after the submission deadline.
 
+{% if current_hw.report_required %}
 ## Preparing your python notebook to clearly document what you have done
 
-You should prepare a clear summary of what you did in this assignment.  For your documentation and analysis should be organized into clear sections, with grammatical English (full sentences).  Use figures, graphs, tables to compare results of different experiments.  
+You should prepare a clear summary of what you did in this assignment. Organize your documentation and analysis into clear sections with full sentences, and use figures, graphs, and tables to compare results of different experiments.
 
 The documentation and analysis in your python notebook should include the following:
-<!-- * Group name with names of group members -->
-* A short **description of the task** (e.g. the problem you are solving) in your own words.  Make sure to indicate what is the expected input and output.   
-* Short description of your method 
-* Results (both quantitative and qualitative) comparing your method to the baseline (default) solution.   For  qualitative results, you should include some illustrative examples of the baseline vs your solution. For quantitative results, you would present tables/figures comparing how well the different methods performed (e.g. report and compare the accuracy of the baseline and your method). 
-* Discussion of alternative methods you tried and how well they worked (or didn't work)
-<!-- * Breakdown of contributions by each group member -->
+* A short **description of the task** (e.g. the problem you are solving) in your own words, indicating the expected input and output.
+* Short description of your method.
+* Results (both quantitative and qualitative) comparing your method to the baseline (default) solution.
+* Discussion of alternative methods you tried and how well they worked (or didn't work).
+{% endif %}
 
-<!-- You can optionally prepare a short (1-2 pages) pdf.  Your report should be submitted as `report.pdf` to  to [{{site.hwp-report-submit.name}}]({{site.hwdates[4].hwp-report-submit-url}}).
-Using LaTex for preparing your reports is recommended (see [Overleaf](https://www.overleaf.com) for online editing of LaTex documents), but not required. -->
+## Submit your assignment on {{ site.hwsubmit.name }}
 
-## Submit your homework on {{ site.hwsubmit.name }}
-
-Once you are done with your homework submit all the relevant materials
-to {{ site.hwsubmit.name }} for evaluation.
+Once you are done, submit your files on [{{ site.hwsubmit.name }}]({{ site.hwsubmit.url }}) as a group submission (team of {{ site.group.minsize }}–{{ site.group.maxsize }} students).
 
 ### Create output.zip
 
-Once you have a working solution in `answer/prefixtune.py` create
-the `output.zip` for upload to Coursys using:
+Once you have a working solution in `answer/prefixtune.py`, create `output.zip` for upload to {{ site.hwsubmit.name }} using:
 
     python3 zipout.py
 
 ### Create source.zip
 
-To create the `source.zip` file for upload to {{ site.hwsubmit.name }} do:
+To create `source.zip` for upload to {{ site.hwsubmit.name }} do:
 
     python3 zipsrc.py
 
 You must have the following files or `zipsrc.py` will complain about it:
 
-* `answer/prefixtune.py` -- this is your solution to the homework. start by copying `default.py` as explained above.
-* `answer/prefixtune.ipynb` -- this is the iPython notebook that will be your write-up for the homework.
-
-In addition, each group member should write a short description of their contribution in `answer/README.username`, replacing `username` with their own SFU ID.
+* `answer/prefixtune.py` -- this is your solution to the assignment.
+{% if current_hw.report_required %}
+* `answer/prefixtune.ipynb` -- this is the iPython notebook that will be your write-up for the assignment.
+{% endif %}
 
 ### Upload to {{ site.hwsubmit.name }}
 
-Go to `Programming Homework 4` on {{ site.hwsubmit.name }} and do a group submission:
+Go to `{{ current_hw.label }}: {{ current_hw.title }}` on [{{ site.hwsubmit.name }}]({{ site.hwsubmit.url }}) and submit as a group:
 
-* Upload `output.zip` and `source.zip` to [{{ site.hwsubmit.name }}]({{ site.hwsubmit.url }}/+hwp4/)
+* Upload `output.zip` and `source.zip` to [{{ site.hwsubmit.name }}]({{ site.hwsubmit.url }}).
+* Make sure your `source.zip` matches your team's GitHub repository.
+{% if current_hw.report_required %}
 * Make sure you have documented your approach and analysis in `answer/prefixtune.ipynb` (which serves as your report).
-* Check if each group member has a `answer/README.username`.
+* Check if each group member has an `answer/README.username`.
+{% else %}
+* **No written report is required** — grading is **auto-graded** based on your `output.zip` (dev/test BLEU scores) and valid code in `source.zip`.
+{% endif %}
 
 ## Grading
 
+{% if current_hw.report_required %}
 The grading is split up into the following components:
 
 * dev scores (see Table below)
 * test scores (see Table below)
 * Documentation and analysis quality in the Python notebook
-* Code content and quality 
+* Code content and quality
    * Make sure that you are not using any external data sources in your solution.
    * Make sure you have implemented the fine-tuning model improvements yourself without using external libraries.
-* Check if each group member has a `answer/README.username` and has documented their contributions.
+* Check if each group member has an `answer/README.username` and has documented their contributions.
+{% else %}
+This assignment is **auto-graded only** (no written report required), evaluated using your dev and test BLEU scores (see Table below) with verification against `source.zip` (no external data sources or unauthorized external fine-tuning libraries).
+{% endif %}
 
 Your BLEU score should be equal to or greater than the score listed for the corresponding marks.
 

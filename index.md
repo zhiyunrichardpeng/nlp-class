@@ -4,18 +4,17 @@ img: C-3PO
 img_link: "http://en.wikipedia.org/wiki/Languages_in_Star_Wars"
 caption: "In Star Wars, C-3PO is fluent in over six million forms of communication."
 title: Course Information
-active_tab: main_page 
+active_tab: main_page
 ---
 
-## Natural Language Processing <span class="text-muted">{{ site.semester }}</span>
-
+## {{ site.course_code }}: Natural Language Processing <span class="text-muted">{{ site.semester }} ({{ site.course_level }})</span>
 
 Imagine a world where you can pick up a phone and talk in English,
 while at the other end of the line your words are [spoken in
-Chinese](https://www.youtube.com/watch?v=Nu-nlQqFCKg).  Imagine a
+Chinese](https://www.youtube.com/watch?v=Nu-nlQqFCKg). Imagine a
 [computer animated representation of
 yourself](http://mitpress.mit.edu/books/embodied-conversational-agents)
-speaking fluently what you have written in an email. Imagine a computer [writing new poetry and stories](https://www.gwern.net/GPT-3) from a prompt or [generating art 
+speaking fluently what you have written in an email. Imagine a computer [writing new poetry and stories](https://www.gwern.net/GPT-3) from a prompt or [generating art
 based on descriptions](https://huggingface.co/spaces/stabilityai/stable-diffusion). Imagine
 automatically uncovering protein/drug interactions in [petabytes
 of medical abstracts](http://fable.chop.edu/). Imagine feeding a
@@ -23,82 +22,88 @@ computer an ancient script that no living person can read, then
 listening as [the computer reads aloud in this dead
 language](https://isi.edu/natural-language/mt/decipher.html).
 Imagine a computer that can [do better than humans at answering
-questions](https://www.youtube.com/watch?v=lI-M7O_bRNg).  
+questions](https://www.youtube.com/watch?v=lI-M7O_bRNg).
 
-Natural Language Processing is the automatic analysis of human
-languages such as English, Korean, and thousands of others analyzed
-by computer algorithms. Unlike artificially created programming
-languages where the structure and meaning of programs is easy to
-encode, human languages provide an interesting challenge, both in
-terms of its analysis and the learning of language from observations.
+Natural Language Processing (NLP) is the automatic analysis and generation of human
+languages by computational algorithms. In this **graduate course ({{ site.course_code }})**,
+we explore the mathematical foundations and practical mechanisms behind modern NLP systems
+and Large Language Models (LLMs)—from probabilistic language modeling and text classification
+to neural sequence models, Transformers, pretraining, posttraining/alignment, and contemporary
+multimodal and generative AI frontiers.
 
 #### Instructor
-* [Zhiyun (Richard) Peng](https://zhiyunrichardpeng.github.io/)
+* [Zhiyun (Richard) Peng](https://zhiyunrichardpeng.github.io/) (`zpa18@sfu.ca`)
 
 #### Teaching Assistants
 <ul>
 {% for ta in site.tas %}
-<li>{{ ta.name }}, <code>{{ ta.email }}</code>, Office hour: {{ ta.officehour }}.</li>
+<li>{{ ta.name }}{% if ta.email != "TBD" %}, <code>{{ ta.email }}</code>{% endif %}, Office hour: {{ ta.officehour }}.</li>
 {% endfor %}
 </ul>
 
 #### Asking for help
-* Ask for help on [{{site.forumname}}]({{ site.forum }})
-* Instructor office hours: {{ site.officehour }} 
-* <b>No emails</b> to the TAs and strictly emails about personal matters to the instructor
-* Use only SFU email address and use either `cmpt413:` or`cmpt713:` as subject prefix
-* Always post to the [{{site.forumname}}]({{ site.forum }}) instead of email. If you have to email use your SFU email address only.
+* Ask for help on the [{{ site.forumname }}]({{ site.forum }})
+* Instructor office hours: {{ site.officehour }}
+* <b>No emails</b> to the TAs; send emails to the instructor strictly for personal matters
+* Use only your SFU email address and include `cmpt713:` as the subject prefix
+* Always post course questions to the [{{ site.forumname }}]({{ site.forum }}) instead of emailing so all students benefit from clarifications.
 
 #### Time and place
-* Sep 9 – Dec 6, 2026: Wed, 1:30–2:20 p.m.
-* Sep 9 – Dec 6, 2026: Fri, 12:30–2:20 p.m.
-* location : TBD, Burnaby campus.
-* Last day of classes: {{ site.lastday }}
+* **Term dates**: {{ site.calendar_term_dates }} (SFU Reading Break: {{ site.reading_break }}; Exam Period: {{ site.exam_period }})
+* **Lecture schedule &amp; location**: TBD, Burnaby campus
+* **Last day of classes**: {{ site.lastday }}
+* **Course platform**: [{{ site.platform }}]({{ site.canvas }}) only (Coursys and Gradescope are not used)
 
-Links to course material will be made available on [Coursys]({{ site.coursys }}).
+#### Prerequisites &amp; Requirements
+There are no formal prerequisites for this graduate course; however, students are expected to be comfortable with the following:
+* **Proficiency in Python**: Programming assignments are implemented in Python using NumPy and PyTorch.
+* **Calculus and Linear Algebra** (MATH 151, MATH 232/240 or equivalent): Comfort with multivariable derivatives and matrix calculus.
+* **Basic Probability and Statistics** (CMPT 210 or STAT 270 or equivalent).
+* **Basic Machine Learning** (CMPT 726 / CMPT 410 or equivalent): Strongly recommended.
+* **Self-Learning Tutorials**: Optional self-learning tutorials (Tutorials 0–10) are provided on the [Schedule]({{ site.baseurl }}/schedule.html) to review prerequisite math, Python/Unix, and PyTorch fundamentals.
 
-<!-- #### Calendar
-* [Subscribe]({{ site.calendar }})
- -->
-
-#### Prerequisites
-There are no formal prerequisites for this class.  However, you are expected to be familiar with the following:
-* Proficiency in Python - Programming assignments will be in python (numpy and pytorch will be used).
-* Calculus and Linear Algebra (MATH 151, MATH 232/240) - You will need to be comfortable with taking multivariable derivatives
-* Basic Probability and Statistics (CMPT 210 or STAT 270)
-* Basic Machine Learning (CMPT 410/726) is strongly recommended (Note: CMPT 410 was previously offered as CMPT 419 under the title "Machine Learning")
-
-There will be optional TA led tutorials that will help review these topics. 
-
-#### Textbook
-* No required textbook. Online readings provided in Syllabus.
-* Many of the readings will be from the following:
-  * [Speech and Language Processing](https://web.stanford.edu/~jurafsky/slp3/) by [Dan Jurafsky](http://www.stanford.edu/~jurafsky) and [James Martin](http://www.cs.colorado.edu/~martin).
-  * [Natural Language Processing](https://github.com/jacobeisenstein/gt-nlp-class/blob/master/notes/eisenstein-nlp-notes.pdf) by [Jacob Eisenstein](https://jacobeisenstein.github.io/)
-  * [A Primer on Neural Network Models for Natural Language Processing](http://u.cs.biu.ac.il/~yogo/nnlp.pdf) by Yoav Goldberg (see also [Neural Network methods for Natural Language Processing](http://www.morganclaypool.com/doi/10.2200/S00762ED1V01Y201703HLT037)).
-
+#### Reference Books &amp; Materials
+* No required paid textbook. Free online readings and lecture slides are provided via the course website and [{{ site.platform }}]({{ site.canvas }}).
+* Recommended references:
+  * [Speech and Language Processing (3rd ed.)](https://web.stanford.edu/~jurafsky/slp3/) by [Dan Jurafsky](http://www.stanford.edu/~jurafsky) and [James Martin](http://www.cs.colorado.edu/~martin).
+  * [Natural Language Processing](https://github.com/jacobeisenstein/gt-nlp-class/blob/master/notes/eisenstein-nlp-notes.pdf) by [Jacob Eisenstein](https://jacobeisenstein.github.io/).
+  * [A Primer on Neural Network Models for Natural Language Processing](http://u.cs.biu.ac.il/~yogo/nnlp.pdf) by Yoav Goldberg (see also [Neural Network Methods for Natural Language Processing](http://www.morganclaypool.com/doi/10.2200/S00762ED1V01Y201703HLT037)).
+  * [Foundations of Large Language Models](https://arxiv.org/pdf/2501.09223) by [Tong Xiao](https://www.nlplab.com/members/xiaotong) and [Jingbo Zhu](https://www.nlplab.com/members/zhujingbo.html).
 
 #### Grading
-* Submit all homework assignments and check your grades on [Coursys]({{ site.coursys }}). We have discontinued the usage of Gradescope and Canvas. Deadlines and course information in Coursys will synchronize with the main website.
-* Programming setup and diagnostic homework (4%)
-  * HW0 due on {{ site.hwdates[0].deadline }} 
-* Four homeworks (16% total - 4% each). Due dates:
-  * HW1 on {{ site.hwdates[1].deadline }} 
-  * HW2 on {{ site.hwdates[2].deadline }} 
-  * HW3 on {{ site.hwdates[3].deadline }} 
-  * HW4 on {{ site.hwdates[4].deadline }} 
-* Midterm Exam (20%)
-* Final Exam (25%)
-* Final Project (25% total)
-  * Project Proposal: Due on {{ site.hwdates[5].proposal }} (3%)
-  * Project Milestone: Due on {{ site.hwdates[5].milestone }} (5%)
-  * Project "Poster" Presentation: {{ site.hwdates[5].poster }} (5%)
-  * Project Report and Code: Due on {{ site.hwdates[5].deadline }} (12%)
-* Participation (10%): In-person attendance.
-* Bonus: Quizzes 1 and 2 (1 point each) will be added to your final score as bonus points outside the standard grading scheme. The bonus scores are added AFTER the curve. Please use the conceptual assignments to review the course materials.
+All quizzes, programming assignments, and project deliverables are submitted and graded exclusively on **[{{ site.platform }}]({{ site.canvas }})** (Coursys and Gradescope are not used). The grading breakdown totals **100%**:
+
+* **Online Conceptual Quizzes ({{ site.quizzes.total_weight }})**
+  * Canvas-only online quizzes (Quizzes 1–4, Weeks 1–9) replacing written conceptual assignments.
+  * **Unlimited attempts** are allowed before each quiz deadline.
+* **Programming Assignments (8% total — 4% each)**
+  * Completed in your course team (**{{ site.group.minsize }}–{{ site.group.maxsize }} students**, same team as the Final Project).
+  * **Auto-graded only** (no written report or notebook write-up required).
+  {% for hw in site.programming_homeworks %}{% if hw.enabled %}
+  * **{{ hw.label }}**: [{{ hw.title }}]({{ site.baseurl }}/{{ hw.page }}) ({{ hw.weight }}) — Out {{ hw.startdate }}, Due {{ hw.deadline }}
+  {% endif %}{% endfor %}
+* **Midterm Exam ({{ site.exams.midterm.weight }})**
+  * {{ site.exams.midterm.date }} — {{ site.exams.location }}.
+  * Focuses on **{{ site.exams.midterm.focus }}**.
+* **Final Exam ({{ site.exams.final.weight }})**
+  * {{ site.exams.final.date }} — {{ site.exams.location }}.
+  * Focuses on **{{ site.exams.final.focus }}**.
+* **Final Project ({{ site.project_dates.total_weight }} total)** — Launched {{ site.project_dates.launch }} (teams of **{{ site.group.minsize }}–{{ site.group.maxsize }} students**):
+  * Project Proposal: {{ site.project_dates.proposal_weight }} — Due {{ site.project_dates.proposal }}
+  * Project Milestone: {{ site.project_dates.milestone_weight }} — Due {{ site.project_dates.milestone }}
+  * Video &amp; Live Presentation: {{ site.project_dates.presentation_weight }} — {{ site.project_dates.presentation }} *(Live presentations take place in Week 13; the instructor takes live notes and forwards them to the TA.)*
+  * Final Report &amp; Code: {{ site.project_dates.report_code_weight }} — Due {{ site.project_dates.report_code }} *(The TA grades Video &amp; Live Presentation together with Report &amp; Code in a unified evaluation during the Exam Period.)*
+* **Participation (3%)**: In-person lecture attendance.
+
+#### Teamwork &amp; Project Policy
+* Students form teams of **{{ site.group.minsize }}–{{ site.group.maxsize }} members** in Week 2 and remain in the same team for both programming assignments and the final project.
+* Larger teams are welcome to pursue more ambitious research projects, with **proportionally higher expectations for project scope and deliverables**.
+* Every project submission must include a clear **individual contributions description**; TAs review these descriptions during grading, and **free-riders will receive grade penalties**.
 
 #### Exams
-* We will try to provide sample exams for midterm and final exam. 
-* A calculator and one page (double sided) cheat sheet are allowed. 
-* Final Exam: Dec 13, 2026, 12:00 PM – 2:00 PM at SSCC 9002.
-
+* Both the Midterm and Final exams are held **in-person on CSIL computers** (exact room TBD).
+* **Fall 2026 exam rules apply**:
+  * Sample exams will be provided for both the midterm and final exam.
+  * A **calculator** and **one page (double-sided) cheat sheet** are allowed.
+* **Midterm scope**: Weeks 1–6 classic NLP/ML concepts and gradient calculations.
+* **Final scope**: ~80–85% Transformers/LLM architecture, pretraining, and posttraining (conceptual, quantitative, and diagnostic analysis) + ~15–20% advanced topics, with light continuity from Weeks 1–6 foundations.
