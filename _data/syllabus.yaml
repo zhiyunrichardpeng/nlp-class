@@ -596,7 +596,7 @@
       url: "assets/lecture-slides/L16-peft.pdf"
   readings:
     - title: "HuggingFace PEFT: Parameter-Efficient Fine-Tuning of Billion-Scale Models on Low-Resource Hardware"
-      author: Sourab Mangrulkar, Sayak Paul"
+      author: "Sourab Mangrulkar, Sayak Paul"
       url: "https://huggingface.co/blog/peft"
     - title: "Prefix-Tuning: Optimizing Continuous Prompts for Generation"
       author: "Xiang Lisa Li, Percy Liang"
@@ -829,4 +829,61 @@
   current: false
   notes:
     - title: "Grounded Natural Language"
-      url: "assets/lecture-slides/L22-grounding.pdf"
+      url: "assets/lecture-slides/L24-grounding.pdf"
+- title: "LLM Agents and Tool Use"
+  tag: agents
+  include: true
+  current: true
+  notes:
+    - title: "LLM Agents"
+      url: "assets/lecture-slides/L25-LLM-agents.pdf"
+  readings:
+    - title: "ReAct: Synergizing Reasoning and Acting in Language Models"
+      author: "Shunyu Yao, Jeffrey Zhao, Dian Yu, Nan Du, Izhak Shafran, Karthik Narasimhan, Yuan Cao"
+      url: "https://arxiv.org/abs/2210.03629"
+    - title: "Toolformer: Language Models Can Teach Themselves to Use Tools"
+      author: "Timo Schick, Jane Dwivedi-Yu, Roberto Dessì, Roberta Raileanu, Maria Lomeli, Luke Zettlemoyer, Nicola Cancedda, Thomas Scialom"
+      url: "https://arxiv.org/abs/2302.04761"
+    - title: "LLM Powered Autonomous Agents"
+      author: "Lilian Weng"
+      url: "https://lilianweng.github.io/posts/2023-06-23-agent/"
+      optional: true
+- title: "NLP Safety, Alignment Risks & Responsible LLMs"
+  tag: safety
+  include: true
+  current: true
+  notes:
+    - title: "LLM Safety and Jailbreaking"
+      url: "assets/lecture-slides/2026-03-25-JialinSong-LLMJailbreak.pdf"
+  readings:
+    - title: "Constitutional AI: Harmlessness from AI Feedback"
+      author: "Yuntao Bai et al."
+      url: "https://arxiv.org/abs/2212.08073"
+    - title: "Universal and Transferable Adversarial Attacks on Aligned Language Models"
+      author: "Andy Zou, Zifan Wang, Nicholas Carlini, Milad Nasr, J. Zico Kolter, Matt Fredrikson"
+      url: "https://arxiv.org/abs/2307.15043"
+    - title: "A Survey on Hallucination in Large Language Models"
+      author: "Lei Huang et al."
+      url: "https://arxiv.org/abs/2311.05232"
+      optional: true
+- title: "CNNs, VAEs and Diffusion Models for Natural Language Processing"
+  tag: gen_nlp
+  include: true
+  current: true
+  notes:
+    - title: "CNNs, VAEs and Diffusion Models"
+      url: "assets/lecture-slides/L16-CNN-VAE-DIFFUSION.pptx"
+  readings:
+    - title: "Convolutional Neural Networks for Sentence Classification"
+      author: "Yoon Kim"
+      url: "https://aclanthology.org/D14-1181/"
+    - title: "Generating Sentences from a Continuous Space"
+      author: "Samuel R. Bowman, Luke Vilnis, Oriol Vinyals, Andrew M. Dai, Rafal Jozefowicz, Samy Bengio"
+      url: "https://aclanthology.org/K16-1002/"
+    - title: "Diffusion-LM Improves Controllable Text Generation"
+      author: "Xiang Lisa Li, John Thickstun, Ishaan Gulrajani, Percy Liang, Tatsunori B. Hashimoto"
+      url: "https://arxiv.org/abs/2205.14217"
+    - title: "Simple and Effective Masked Diffusion Language Models (MDLM)"
+      author: "Subham Sekhar Sahoo, Marianne Arriola, Yair Schiff, Aaron Gokaslan, Edgar Marroquin, Justin T. Chiu, Alexander Rush, Volodymyr Kuleshov"
+      url: "https://arxiv.org/abs/2406.07524"
+      optional: true

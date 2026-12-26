@@ -1,227 +1,271 @@
 - week:
   num: 1
   dates:
-  - date: "Jan 5–8"
-    title: "Introduction (NLP history & language modeling basics)"
+  - date: "Tue Jan 5"
+    title: "Course Introduction, NLP Overview & Tokenization (BLU 10021, 1:30–2:20 PM)"
     lecture: "intro"
     leclinks:
-      - name: "L1-intro (Fall 2026 ref)"
+      - name: "L1-intro (ref)"
         url: "assets/lecture-slides/L1-intro.pdf"
     quiz: "Canvas Setup; Quiz 1 Out (unlimited attempts)"
-  - date: "Jan 5–8"
-    title: "Introduction 2 and Language Modeling"
+  - date: "Thu Jan 7"
+    title: "Statistical & Probabilistic Language Modeling (N-grams & Perplexity) (BLU 10021, 12:30–2:20 PM)"
     lecture: "lm"
     leclinks:
-      - name: "L1a-intro-2 (Fall 2026 ref)"
+      - name: "L1a-intro-2 (ref)"
         url: "assets/lecture-slides/L1a-intro-2.pdf"
-      - name: "L1b-language-models (Fall 2026 ref)"
+      - name: "L1b-language-models (ref)"
         url: "assets/lecture-slides/L1b-language-models.pdf"
-  - date: "Jan 5–8"
+  - date: "Thu Jan 7"
     tutorial: 0
 
 - week:
   num: 2
   dates:
-  - date: "Jan 11–15"
-    title: "Text Classification: Naive Bayes & Evaluation"
+  - date: "Tue Jan 12"
+    title: "Text Classification: Naive Bayes & Evaluation Metrics"
     lecture: "classifiers"
     leclinks:
-      - name: "L2-classification (Fall 2026 ref)"
+      - name: "L2-classification (ref)"
         url: "assets/lecture-slides/L2-classification.pdf"
     readings: ["jm4"]
-  - date: "Jan 11–15"
-    title: "Text Classification: Logistic Regression; Project Launch & Team Formation (Teams of 2–6)"
+  - date: "Thu Jan 14"
+    title: "Text Classification: Logistic Regression; Project Launch & Team Formation (Teams of 2–3)"
     lecture: "classifiers"
     leclinks:
-      - name: "L3-classification-LR (Fall 2026 ref)"
+      - name: "L3-classification-LR (ref)"
         url: "assets/lecture-slides/L3-classification-LR-zp.pdf"
-      - name: "Project Overview (Fall 2026 ref)"
+      - name: "Project Overview (ref)"
         url: "assets/lecture-slides/Project related P53 done.pptx"
     readings: ["jm5"]
-    project: "Project Launched (Teams of 2–6)"
-  - date: "Jan 11–15"
+    project: "Project Launched (Teams of 2–3)"
+  - date: "Thu Jan 14"
     tutorial: 1
 
 - week:
   num: 3
   dates:
-  - date: "Jan 18–22"
-    title: "Neural Network Review & Word Representations"
+  - date: "Tue Jan 19"
+    title: "Neural Network Foundations for NLP"
     lecture: "ff"
     leclinks:
-      - name: "L4-neural-nets (Fall 2026 ref)"
+      - name: "L4-neural-nets (ref)"
         url: "assets/lecture-slides/L4-neural-nets-zp.pptx"
     quiz: "Quiz 1 Due; Quiz 2 Out"
-  - date: "Jan 18–22"
-    title: "Word Representations and Neural Language Models"
+  - date: "Thu Jan 21"
+    title: "Word Representations & Neural Language Models"
     lecture: "wordvec"
     leclinks:
-      - name: "L5-wordvectors (Fall 2026 ref)"
+      - name: "L5-wordvectors (ref)"
         url: "assets/lecture-slides/L5-wordvectors-zp.pptx"
-  - date: "Jan 18–22"
+  - date: "Thu Jan 21"
     tutorial: 2
 
 - week:
   num: 4
   dates:
-  - date: "Jan 25–29"
-    title: "Word2Vec (Representation Learning & Objectives)"
+  - date: "Tue Jan 26"
+    title: "Word2Vec: Distributional Semantics & Training Objectives"
     lecture: "wordvec"
     leclinks:
-      - name: "L6-word2vec (Fall 2026 ref)"
+      - name: "L6-word2vec (ref)"
         url: "assets/lecture-slides/L6-word2vec.pptx"
-    project: "Team Roster Finalized (2–6 students); Project Prep"
-  - date: "Jan 25–29"
+    project: "Team Roster Finalized (2–3 students)"
+  - date: "Thu Jan 28"
+    title: "Word Embeddings Analysis, Evaluation & NLP Applications"
+    lecture: "wordvec"
+    leclinks:
+      - name: "L6-word2vec (ref)"
+        url: "assets/lecture-slides/L6-word2vec.pptx"
+    project: "Project Prep"
+  - date: "Thu Jan 28"
     tutorial: 3
 
 - week:
   num: 5
   dates:
-  - date: "Feb 1–5"
-    title: "Word2Vec (Continued, Evaluation & Analysis)"
-    lecture: "wordvec"
+  - date: "Tue Feb 2"
+    title: "Sequence Labeling & Hidden Markov Models (HMMs) for NLP"
+    lecture: "hmm"
     leclinks:
-      - name: "L6-word2vec (Fall 2026 ref)"
-        url: "assets/lecture-slides/L6-word2vec.pptx"
+      - name: "L9-sequence-modeling (ref)"
+        url: "assets/lecture-slides/L9-sequence-modeling -zp.pptx"
     quiz: "Quiz 2 Due; Quiz 3 Out"
+  - date: "Thu Feb 4"
+    title: "Neural Sequence Modeling: RNNs for Language Processing"
+    lecture: "rnn"
+    leclinks:
+      - name: "L10-RNN (ref)"
+        url: "assets/lecture-slides/L10-RNN-zp.pptx"
     project: "Due: Project Proposal (4%)"
-  - date: "Feb 1–5"
+  - date: "Thu Feb 4"
     tutorial: 4
 
 - week:
   num: 6
   dates:
-  - date: "Feb 8–12"
-    title: "Sequence Models (HMMs)"
-    lecture: "hmm"
-    leclinks:
-      - name: "L9-sequence-modeling (Fall 2026 ref)"
-        url: "assets/lecture-slides/L9-sequence-modeling -zp.pptx"
-    project: "Project Work"
-  - date: "Feb 8–12"
-    title: "Neural Sequence Modeling (RNNs)"
+  - date: "Tue Feb 9"
+    title: "Gated Recurrent Models (LSTM/GRU) for Text"
     lecture: "rnn"
     leclinks:
-      - name: "L10-RNN (Fall 2026 ref)"
-        url: "assets/lecture-slides/L10-RNN-zp.pptx"
-  - date: "Feb 8–12"
+      - name: "L11a-LSTM-GRU (ref)"
+        url: "assets/lecture-slides/L11a-LSTM-GRU-zp.pptx"
+    project: "Project Work"
+  - date: "Thu Feb 11"
+    title: "Sequence-to-Sequence Models, Cross-Attention & Neural Machine Translation"
+    lecture: "seq2seq"
+    leclinks:
+      - name: "L11b-sequence-generation (ref)"
+        url: "assets/lecture-slides/L11b-sequence-generation-zp.pptx"
+      - name: "benchmarks"
+        url: "assets/slides/benchmarks.pdf"
+  - date: "Thu Feb 11"
     tutorial: 5
 
 - week:
   num: "Break"
   dates:
-  - date: "Feb 15–21"
+  - date: "Feb 16 & Feb 18"
     noclass: true
-    title: "Family Day (Feb 15) & SFU Reading Break (Feb 16–21)"
+    title: "Family Day (Feb 15) & SFU Reading Break (Feb 15–21)"
 
 - week:
   num: 7
   dates:
-  - date: "Feb 22–26"
-    title: "Midterm Exam (In-person on CSIL computers: Weeks 1–6 classic NLP/ML concepts & gradient calculations; calculator + 1 double-sided cheat sheet)"
-    lecture: "midterm"
-    quiz: "Quiz 3 Due"
-  - date: "Feb 22–26"
-    title: "Neural Sequence Modeling (LSTM/GRU) & Sequence-to-Sequence Models"
-    lecture: "tasks"
+  - date: "Tue Feb 23"
+    title: "Transformers & Self-Attention for NLP"
+    lecture: "transformers"
     leclinks:
-      - name: "L11a-LSTM-GRU (Fall 2026 ref)"
-        url: "assets/lecture-slides/L11a-LSTM-GRU-zp.pptx"
-      - name: "L11b-sequence-generation (Fall 2026 ref)"
-        url: "assets/lecture-slides/L11b-sequence-generation-zp.pptx"
-      - name: "benchmarks"
-        url: "assets/slides/benchmarks.pdf"
+      - name: "L12-transformers (ref)"
+        url: "assets/lecture-slides/L12-transformers-zp.pptx"
     hwout_id: "hw3"
-  - date: "Feb 22–26"
+    quiz: "Quiz 3 Due"
+  - date: "Thu Feb 25"
+    title: "Midterm Exam (In-person on CSIL computers, 12:30–2:20 PM: Weeks 1–6 classic NLP/ML concepts & gradient calculations; calculator + 1 double-sided cheat sheet)"
+    lecture: "midterm"
+  - date: "Thu Feb 25"
     tutorial: 6
 
 - week:
   num: 8
   dates:
-  - date: "Mar 1–5"
-    title: "Transformers and Self-Attention"
-    lecture: "transformers"
+  - date: "Tue Mar 2"
+    title: "Modern LLM Architectures, Contextual Embeddings & Decoding Strategies"
+    lecture: "decoding"
     leclinks:
-      - name: "L12-transformers (Fall 2026 ref)"
-        url: "assets/lecture-slides/L12-transformers-zp.pptx"
+      - name: "L17-modern-llms (ref)"
+        url: "assets/lecture-slides/L17-modern-llms.pdf"
     quiz: "Quiz 4 Out"
-  - date: "Mar 1–5"
-    title: "Modern LLM Architecture"
+  - date: "Thu Mar 4"
+    title: "Pretraining Language Models, Scaling Laws & Parameter-Efficient Fine-Tuning (PEFT / Prefix Tuning / LoRA)"
+    lecture: "llms"
+    leclinks:
+      - name: "L14-pretraining (ref)"
+        url: "assets/lecture-slides/L14-pretraining-zp.pptx"
+      - name: "L16-peft (ref)"
+        url: "assets/lecture-slides/L16-peft.pdf"
     hwout_id: "hw4"
-  - date: "Mar 1–5"
+  - date: "Thu Mar 4"
     tutorial: 7
 
 - week:
   num: 9
   dates:
-  - date: "Mar 8–12"
-    title: "Pretraining Language Models"
-    lecture: "llms"
+  - date: "Tue Mar 9"
+    title: "In-Context Learning, Few-Shot Prompting & Instruction Tuning (SFT)"
+    lecture: "instruct"
     leclinks:
-      - name: "L14-pretraining (Fall 2026 ref)"
-        url: "assets/lecture-slides/L14-pretraining-zp.pptx"
-  - date: "Mar 8–12"
-    title: "Posttraining — Preference Alignment & Reasoning"
-    lecture: "preference"
-    leclinks:
-      - name: "L15-fewshot-and-rest (Fall 2026 ref)"
+      - name: "L15-fewshot-and-rest (ref)"
         url: "assets/lecture-slides/L15-fewshot-and-rest-zp.pptx"
+      - name: "L18-instruct-tuning (ref)"
+        url: "assets/lecture-slides/L18-instruct_tuning.pdf"
+  - date: "Thu Mar 11"
+    title: "Post-Training: Preference Alignment (RLHF, DPO, GRPO) & Reasoning in LLMs"
+    lecture: "alignment"
+    leclinks:
+      - name: "L19-preference-alignment (ref)"
+        url: "assets/lecture-slides/L19-preference-alignment.pdf"
+      - name: "L19-reasoning (ref)"
+        url: "assets/lecture-slides/L19-reasoning.pdf"
     hwdue_id: "hw3"
     quiz: "Quiz 4 Due (Final Quiz)"
-  - date: "Mar 8–12"
+  - date: "Thu Mar 11"
     tutorial: 8
 
 - week:
   num: 10
   dates:
-  - date: "Mar 15–19"
-    title: "Advanced Topics: CNN, VAE, GAN, and Diffusion (Part 1)"
+  - date: "Tue Mar 16"
+    title: "Retrieval-Augmented Generation (RAG) & Knowledge-Grounded NLP"
+    lecture: "rag"
     leclinks:
-      - name: "L16-CNN-VAE-DIFFUSION (Fall 2026 ref)"
-        url: "assets/lecture-slides/L16-CNN-VAE-DIFFUSION.pptx"
+      - name: "L23-retrieval (ref)"
+        url: "assets/lecture-slides/L23-retrieval.pdf"
+  - date: "Thu Mar 18"
+    title: "LLM Agents, Tool Use, Planning & Evaluation"
+    lecture: "agents"
+    leclinks:
+      - name: "L25-LLM-agents (ref)"
+        url: "assets/lecture-slides/L25-LLM-agents.pdf"
     hwdue_id: "hw4"
     project: "Due: Project Milestone (5%)"
-  - date: "Mar 15–19"
+  - date: "Thu Mar 18"
     tutorial: 9
 
 - week:
   num: 11
   dates:
-  - date: "Mar 22–26"
-    title: "GAN & Diffusion (Part 2); Reinforcement Learning (Note: Good Friday Mar 26 — university closed)"
+  - date: "Tue Mar 23"
+    title: "NLP Safety, Alignment Risks, Hallucination, Bias & Jailbreaking"
+    lecture: "safety"
+    leclinks:
+      - name: "LLM-Jailbreak-Safety (ref)"
+        url: "assets/lecture-slides/2026-03-25-JialinSong-LLMJailbreak.pdf"
     project: "Project Work (No HW)"
-  - date: "Mar 22–26"
+  - date: "Thu Mar 25"
+    title: "CNNs, VAEs & Diffusion Models for NLP (1D Text CNNs, Latent-Variable Text VAEs & Discrete/Masked Diffusion Language Models)"
+    lecture: "gen_nlp"
+    leclinks:
+      - name: "L16-CNN-VAE-DIFFUSION (ref)"
+        url: "assets/lecture-slides/L16-CNN-VAE-DIFFUSION.pptx"
+    project: "Project Work (No HW)"
+  - date: "Thu Mar 25"
     tutorial: 10
 
 - week:
   num: 12
   dates:
-  - date: "Mar 29–Apr 2"
-    title: "3D Vision, Vision + Language (Foundation Models); Physics AI, World Model, Embodied AI (Note: Easter Monday Mar 29 — university closed)"
+  - date: "Tue Mar 30"
+    title: "Multimodal NLP & Vision-Language Foundation Models"
+    lecture: "grounding"
+    project: "Project Work & Video Prep"
+  - date: "Thu Apr 1"
+    title: "Grounded Language Understanding & Embodied Language Interfaces"
+    lecture: "grounding"
+    leclinks:
+      - name: "L24-grounding (ref)"
+        url: "assets/lecture-slides/L24-grounding.pdf"
     project: "Project Work & Video Prep"
 
 - week:
   num: 13
   dates:
-  - date: "Apr 5–12"
-    title: "Grounding and Multimodal Models"
-    lecture: "grounding"
+  - date: "Tue Apr 6"
+    title: "NLP Frontiers, Evaluation & Course Conclusion"
+    lecture: "conclusion"
     leclinks:
-      - name: "L24-grounding (Fall 2026 ref)"
-        url: "assets/lecture-slides/L24-grounding.pdf"
-    project: "Due: Project Video"
-  - date: "Apr 5–12"
-    title: "Final Project Presentations & Conclusion (Last day of classes: Apr 12)"
-    lecture: "project"
-    leclinks:
-      - name: "L26-conclusion (Fall 2026 ref)"
+      - name: "L26-conclusion (ref)"
         url: "assets/lecture-slides/L26-conclusion.pdf"
+    project: "Due: Project Video"
+  - date: "Thu Apr 8"
+    title: "Final Project Live Presentations (BLU 10021, 12:30–2:20 PM; Last class before Apr 12 term end)"
+    lecture: "project"
     project: "Live Project Presentations (Instructor takes notes & sends to TA)"
 
 - week:
   num: "Exam"
   dates:
   - date: "Apr 14–26"
-    title: "Final Exam (In-person on CSIL computers: ~80–85% Transformers, Pretraining & Posttraining + ~15–20% advanced topics; calculator + 1 double-sided cheat sheet)"
+    title: "Final Exam (In-person on CSIL computers: ~80–85% Transformers, Pretraining, Post-Training, RAG, Agents & Safety + ~15–20% NLP Generative/Multimodal topics; calculator + 1 double-sided cheat sheet)"
     lecture: "final"
     project: "Due: Final Project Report & Code (20%; TA grades Video & Live Presentation + Report & Code together)"

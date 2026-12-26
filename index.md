@@ -26,20 +26,20 @@ questions](https://www.youtube.com/watch?v=lI-M7O_bRNg).
 
 Natural Language Processing (NLP) is the automatic analysis and generation of human
 languages by computational algorithms. In this **graduate course ({{ site.course_code }})**,
-we explore the mathematical foundations and practical mechanisms behind modern NLP systems
-and Large Language Models (LLMs)—from probabilistic language modeling and text classification
-to neural sequence models, Transformers, pretraining, posttraining/alignment, and contemporary
-multimodal and generative AI frontiers.
+we explore the linguistic, mathematical, and practical foundations of modern NLP systems
+and Large Language Models (LLMs)—from tokenization, probabilistic language modeling, and
+text classification to neural sequence models, Transformers, pretraining, parameter-efficient
+adaptation, post-training and alignment, retrieval-augmented generation (RAG), LLM agents,
+NLP safety, generative architectures (CNNs, VAEs, and diffusion models) applied to language,
+and grounded multimodal language understanding.
 
 #### Instructor
 * [Zhiyun (Richard) Peng](https://zhiyunrichardpeng.github.io/) (`zpa18@sfu.ca`)
 
 #### Teaching Assistants
-<ul>
 {% for ta in site.tas %}
-<li>{{ ta.name }}{% if ta.email != "TBD" %}, <code>{{ ta.email }}</code>{% endif %}, Office hour: {{ ta.officehour }}.</li>
+* {{ ta.name }}{% if ta.email != "TBD" %} (`{{ ta.email }}`){% endif %}, Office hour: {{ ta.officehour }}.
 {% endfor %}
-</ul>
 
 #### Asking for help
 * Ask for help on the [{{ site.forumname }}]({{ site.forum }})
@@ -49,8 +49,11 @@ multimodal and generative AI frontiers.
 * Always post course questions to the [{{ site.forumname }}]({{ site.forum }}) instead of emailing so all students benefit from clarifications.
 
 #### Time and place
+* **Section**: {{ site.course_section }}
 * **Term dates**: {{ site.calendar_term_dates }} (SFU Reading Break: {{ site.reading_break }}; Exam Period: {{ site.exam_period }})
-* **Lecture schedule &amp; location**: TBD, Burnaby campus
+* **Lectures**:
+  * **Tuesday**: 1:30 PM – 2:20 PM, **BLU 10021** (Blusson Hall, Burnaby campus)
+  * **Thursday**: 12:30 PM – 2:20 PM, **BLU 10021** (Blusson Hall, Burnaby campus)
 * **Last day of classes**: {{ site.lastday }}
 * **Course platform**: [{{ site.platform }}]({{ site.canvas }}) only (Coursys and Gradescope are not used)
 
@@ -97,7 +100,7 @@ All quizzes, programming assignments, and project deliverables are submitted and
 
 #### Teamwork &amp; Project Policy
 * Students form teams of **{{ site.group.minsize }}–{{ site.group.maxsize }} members** in Week 2 and remain in the same team for both programming assignments and the final project.
-* Larger teams are welcome to pursue more ambitious research projects, with **proportionally higher expectations for project scope and deliverables**.
+* Project scope and deliverables are scaled to team size (teams of 3 are expected to take on proportionally broader experimental scope than teams of 2).
 * Every project submission must include a clear **individual contributions description**; TAs review these descriptions during grading, and **free-riders will receive grade penalties**.
 
 #### Exams
@@ -105,5 +108,5 @@ All quizzes, programming assignments, and project deliverables are submitted and
 * **Fall 2026 exam rules apply**:
   * Sample exams will be provided for both the midterm and final exam.
   * A **calculator** and **one page (double-sided) cheat sheet** are allowed.
-* **Midterm scope**: Weeks 1–6 classic NLP/ML concepts and gradient calculations.
-* **Final scope**: ~80–85% Transformers/LLM architecture, pretraining, and posttraining (conceptual, quantitative, and diagnostic analysis) + ~15–20% advanced topics, with light continuity from Weeks 1–6 foundations.
+* **Midterm scope**: {{ site.exams.midterm.focus }}.
+* **Final scope**: {{ site.exams.final.focus }}.

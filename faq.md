@@ -66,7 +66,7 @@ How to ask a question on the [{{ site.forumname }}]({{ site.forum }}):
 
 * **Team size**: Teams consist of **{{ site.group.minsize }} to {{ site.group.maxsize }} students**. Teams are formed starting in **Week 2** (Project Launch) and finalized by Week 4.
 * **Shared teams**: You work in the **same team** for both the programming assignments (PA1–PA2) and the final project.
-* **Scaled project expectations**: Larger teams are welcome to tackle more ambitious research projects, with **proportionally higher expectations for project scope and deliverables**.
+* **Scaled project expectations**: Project scope and deliverables are scaled to team size (teams of 3 are expected to take on proportionally broader scope than teams of 2).
 * **Individual contributions &amp; free-rider penalty**: Every project submission must include a clear individual contributions description (and git history / documentation as appropriate). **TAs review the contributions description during grading, and free-riders will incur grade penalties** (up to zero marks on group components if a member did not contribute).
 * Use `git` for version control and effective collaboration.
 
@@ -95,8 +95,8 @@ How to ask a question on the [{{ site.forumname }}]({{ site.forum }}):
 * Both the **Midterm Exam (15%, Week 7)** and **Final Exam (25%, Exam Period)** are held **in-person on CSIL computers**.
 * **Fall 2026 rules apply**: Sample exams will be provided; a **calculator** and **one page (double-sided) cheat sheet** are allowed.
 * **Exam scope**:
-    * **Midterm**: Weeks 1–6 classic NLP/ML concepts and gradient calculations.
-    * **Final**: ~80–85% Transformers, pretraining, and posttraining (conceptual, quantitative, and diagnostic analysis) + ~15–20% advanced topics, with light continuity from Weeks 1–6 foundations.
+    * **Midterm**: {{ site.exams.midterm.focus }}.
+    * **Final**: {{ site.exams.final.focus }}.
 * If you must miss an exam due to a valid medical emergency, contact the instructor prior to the exam and submit official documentation. **Make-up exams will not be given under any circumstances.**
 
 ### Mark Appeals

@@ -20,7 +20,7 @@ All project deliverables are submitted and graded exclusively on **[{{ site.proj
 
 * **Team size**: **{{ site.group.minsize }}–{{ site.group.maxsize }} students** per team, formed starting in **Week 2** (finalized by Week 4).
 * **Shared team across coursework**: You remain in the **same team** for both the programming assignments (PA1–PA2) and the final project.
-* **Deliverables scaled to team size**: Larger teams (e.g., 4–6 members) are welcome to pursue more ambitious research projects, with **proportionally higher expectations for project scope, experimental depth, and deliverables**.
+* **Deliverables scaled to team size**: Project scope, experimental depth, and deliverables are scaled to team size (teams of 3 are expected to take on proportionally broader scope than teams of 2).
 * **Individual contributions &amp; free-rider penalty**: Every project submission must include a clear **Breakdown of Contributions** describing what each team member did. TAs carefully review these contribution descriptions during grading, and **free-riders will receive grade penalties** (reduced individual marks).
 
 ## Project Ideas
@@ -30,11 +30,11 @@ Pick a topic you are passionate about and ensure you have a well-defined dataset
 Below is a reference list of [project proposals](https://1sfu-my.sharepoint.com/:w:/g/personal/zpa18_sfu_ca/IQDCRv1c6SI7S4r2kZUM5WjiAa3ffDGkJ5pjVHR0z3sdw6k?e=EFqjLT) (including low-resource/Indigenous language processing and multimodal/physically based AI directions).
 
 Possible project types include:
-* Re-implementing / reproducing a recent paper and conducting systematic ablations
-* Applying or adapting an existing neural/LLM architecture to a new task or domain
-* Designing and evaluating a new model, alignment/posttraining method, or reasoning pipeline
-* Proposing a new training, optimization, or evaluation scheme
-* Experimental and/or theoretical analysis of an NLP or multimodal model
+* Re-implementing / reproducing a recent NLP paper and conducting systematic ablations
+* Applying or adapting an existing neural/LLM architecture to a new NLP task, language, or domain
+* Designing and evaluating a new NLP model, post-training/alignment method, RAG pipeline, or LLM agent system
+* Investigating NLP safety, robustness, hallucination, evaluation benchmarks, or interpretability
+* Experimental and/or theoretical analysis of a language model, generative text model, or grounded multimodal NLP system
 
 For inspiration, browse recent papers at top venues:
 * NLP: ACL, EMNLP, TACL, NAACL, EACL ([ACL Anthology](https://aclanthology.org/))

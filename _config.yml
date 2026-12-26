@@ -7,9 +7,12 @@ markdown: kramdown
 # ==============================================================================
 semester: "Spring 2027"
 course_code: "CMPT 713"
+course_section: "CMPT 713-G100 (4409)"
 course_level: "Graduate Course"
 semcode: 1271
 calendar_term_dates: "January 5 – April 12, 2027"
+lecture_schedule: "Tue 1:30 PM – 2:20 PM & Thu 12:30 PM – 2:20 PM"
+lecture_location: "BLU 10021 (Blusson Hall, Burnaby campus)"
 reading_break: "February 15–21, 2027"
 exam_period: "April 14–26, 2027"
 lastday: "April 12, 2027"
@@ -27,14 +30,14 @@ hwsubmit:
 instructor: zpa18
 officehour: "TBD (Spring 2027)"
 tas:
-  - name: "TBD (Spring 2027)"
-    email: "TBD"
-    officehour: "TBD"
+  - name: "Borui (Scott) Li"
+    email: "bla127@sfu.ca"
+    officehour: "Thursdays 6 to 7 PM on [Zoom](https://sfu.zoom.us/j/83421743065)"
 
 # Team policy (shared across Programming Assignments and Final Project)
 group:
   minsize: 2
-  maxsize: 6
+  maxsize: 3
 
 # ==============================================================================
 # PROGRAMMING HOMEWORK BANK (Reusable across semesters)
@@ -87,8 +90,8 @@ programming_homeworks:
     source_file: "hw3.md"
     repo_dir: "neuralmt"
     weight: "4%"
-    startdate: "Week 7 (Feb 22–26, 2027)"
-    deadline: "Week 9 (Mar 8–12, 2027)"
+    startdate: "Week 7 (Tue Feb 23, 2027)"
+    deadline: "Week 9 (Thu Mar 11, 2027)"
     report_required: false
     autograded: true
   - id: "hw4"
@@ -99,8 +102,8 @@ programming_homeworks:
     source_file: "hw4.md"
     repo_dir: "prefixtune"
     weight: "4%"
-    startdate: "Week 8 (Mar 1–5, 2027)"
-    deadline: "Week 10 (Mar 15–19, 2027)"
+    startdate: "Week 8 (Thu Mar 4, 2027)"
+    deadline: "Week 10 (Thu Mar 18, 2027)"
     report_required: false
     autograded: true
 
@@ -113,36 +116,36 @@ quizzes:
   items:
     - id: "quiz1"
       title: "Quiz 1: Language Modeling & Text Classification"
-      out: "Week 1 (Jan 5–8, 2027)"
-      due: "Week 3 (Jan 18–22, 2027)"
+      out: "Week 1 (Tue Jan 5, 2027)"
+      due: "Week 3 (Tue Jan 19, 2027)"
     - id: "quiz2"
       title: "Quiz 2: Neural Networks & Word Representations"
-      out: "Week 3 (Jan 18–22, 2027)"
-      due: "Week 5 (Feb 1–5, 2027)"
+      out: "Week 3 (Tue Jan 19, 2027)"
+      due: "Week 5 (Tue Feb 2, 2027)"
     - id: "quiz3"
-      title: "Quiz 3: Word2Vec & Sequence Models (HMMs / RNNs)"
-      out: "Week 5 (Feb 1–5, 2027)"
-      due: "Week 7 (Feb 22–26, 2027)"
+      title: "Quiz 3: Word2Vec & Sequence Models (HMMs / RNNs / Seq2Seq)"
+      out: "Week 5 (Tue Feb 2, 2027)"
+      due: "Week 7 (Tue Feb 23, 2027)"
     - id: "quiz4"
-      title: "Quiz 4: Transformers, Pretraining & Posttraining"
-      out: "Week 8 (Mar 1–5, 2027)"
-      due: "Week 9 (Mar 8–12, 2027)"
+      title: "Quiz 4: Transformers, Pretraining, PEFT & Post-Training"
+      out: "Week 8 (Tue Mar 2, 2027)"
+      due: "Week 9 (Thu Mar 11, 2027)"
 
 # ==============================================================================
 # FINAL PROJECT TIMELINE & WEIGHTS (39% total)
 # ==============================================================================
 project_dates:
   total_weight: "39%"
-  launch: "Week 2 (Jan 11–15, 2027)"
-  teams_finalized: "Week 4 (Jan 25–29, 2027)"
-  proposal: "Week 5 (Feb 1–5, 2027)"
+  launch: "Week 2 (Thu Jan 14, 2027)"
+  teams_finalized: "Week 4 (Tue Jan 26, 2027)"
+  proposal: "Week 5 (Thu Feb 4, 2027)"
   proposal_weight: "4%"
-  milestone: "Week 10 (Mar 15–19, 2027)"
+  milestone: "Week 10 (Thu Mar 18, 2027)"
   milestone_weight: "5%"
-  video: "Week 13 (Apr 5–12, 2027)"
-  presentation: "Week 13 (Apr 5–12, 2027)"
+  video: "Week 13 (Tue Apr 6, 2027)"
+  presentation: "Week 13 (Thu Apr 8, 2027)"
   presentation_weight: "10%"
-  presentation_location: "In-class (TBD)"
+  presentation_location: "In-class (BLU 10021)"
   report_code: "Exam Period (Apr 14–26, 2027)"
   report_code_weight: "20%"
   submit_platform: "Canvas"
@@ -156,12 +159,12 @@ exams:
   rules: "Fall 2026 rules apply: sample exam provided; calculator and one page (double-sided) cheat sheet allowed."
   midterm:
     weight: "15%"
-    date: "Week 7 (Feb 22–26, 2027)"
+    date: "Week 7 (Thu Feb 25, 2027, 12:30–2:20 PM)"
     focus: "Weeks 1–6 classic NLP/ML concepts and gradient calculations"
   final:
     weight: "25%"
     date: "Exam Period (Apr 14–26, 2027)"
-    focus: "~80–85% Transformers, pretraining, and posttraining (conceptual, quantitative, and diagnostic analysis) + ~15–20% advanced topics, with light continuity from Weeks 1–6 foundations"
+    focus: "~80–85% Transformers, pretraining, PEFT, post-training (SFT/RLHF/DPO/reasoning), RAG, LLM agents, and NLP safety + ~15–20% NLP generative (CNNs/VAEs/Diffusion for text) and multimodal/grounded language topics, with light continuity from Weeks 1–6 foundations"
 
 # ==============================================================================
 # OPTIONAL SELF-LEARNING TUTORIALS

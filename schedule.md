@@ -7,9 +7,9 @@ title: Schedule
 active_tab: syllabus
 ---
 
-## Schedule ({{ site.semester }} — {{ site.course_code }})
+## Schedule ({{ site.semester }} — {{ site.course_section }})
 
-The schedule is adapted from the Fall 2026 offering and aligned with the SFU Spring 2027 academic calendar (**Jan 5 – Apr 12, 2027**; Reading Break **Feb 15–21, 2027**; Exam Period **Apr 14–26, 2027**). Exact lecture dates and slides will be updated on [{{ site.platform }}]({{ site.canvas }}) as the term progresses.
+Lectures meet in **{{ site.lecture_location }}** on **Tuesdays (1:30 PM – 2:20 PM)** and **Thursdays (12:30 PM – 2:20 PM)** from **Jan 5 – Apr 12, 2027** (Reading Break: **Feb 15–21, 2027**; Exam Period: **Apr 14–26, 2027**). Exact slides, quiz links, and assignment deadlines are managed on [{{ site.platform }}]({{ site.canvas }}).
 
 ### Course Recordings ({{ site.course_code }} — {{ site.semester }})
 * **Canvas / SFU Stream**: TBD (Spring 2027)
